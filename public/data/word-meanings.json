@@ -1,0 +1,4184 @@
+{
+  "अंग": {
+    "transliteration": "ang",
+    "english_meaning": "Body part",
+    "hindi_synonym": "हिस्सा",
+    "part_of_speech": "noun"
+  },
+  "अकल": {
+    "transliteration": "akal",
+    "english_meaning": "Wisdom, smartness",
+    "hindi_synonym": "बुद्धि",
+    "part_of_speech": "noun"
+  },
+  "अकेला": {
+    "transliteration": "akelaa",
+    "english_meaning": "Alone, solo",
+    "hindi_synonym": "एकाकी",
+    "part_of_speech": "adj"
+  },
+  "अगर": {
+    "transliteration": "agar",
+    "english_meaning": "If",
+    "hindi_synonym": "यदि",
+    "part_of_speech": "conj"
+  },
+  "अगला": {
+    "transliteration": "aglaa",
+    "english_meaning": "Next",
+    "hindi_synonym": "आगे वाला",
+    "part_of_speech": "adj"
+  },
+  "अग्नि": {
+    "transliteration": "agni",
+    "english_meaning": "Fire",
+    "hindi_synonym": "आग",
+    "part_of_speech": "noun"
+  },
+  "अचल": {
+    "transliteration": "achal",
+    "english_meaning": "Steady, unmoving",
+    "hindi_synonym": "स्थिर",
+    "part_of_speech": "adj"
+  },
+  "अच्छा": {
+    "transliteration": "achchhaa",
+    "english_meaning": "Good, nice",
+    "hindi_synonym": "बढ़िया",
+    "part_of_speech": "adj"
+  },
+  "अजगर": {
+    "transliteration": "ajgar",
+    "english_meaning": "Python snake",
+    "hindi_synonym": "बड़ा साँप",
+    "part_of_speech": "noun"
+  },
+  "अजय": {
+    "transliteration": "ajay",
+    "english_meaning": "Unbeatable",
+    "hindi_synonym": "अजेय",
+    "part_of_speech": "adj"
+  },
+  "अदरक": {
+    "transliteration": "adrak",
+    "english_meaning": "Ginger",
+    "hindi_synonym": "जड़ मसाला",
+    "part_of_speech": "noun"
+  },
+  "अनार": {
+    "transliteration": "anaar",
+    "english_meaning": "Pomegranate",
+    "hindi_synonym": "दाड़िम",
+    "part_of_speech": "noun"
+  },
+  "अनुज": {
+    "transliteration": "anuj",
+    "english_meaning": "Younger brother",
+    "hindi_synonym": "छोटा भाई",
+    "part_of_speech": "noun"
+  },
+  "अपना": {
+    "transliteration": "apna",
+    "english_meaning": "One's own",
+    "hindi_synonym": "निजी",
+    "part_of_speech": "pronoun"
+  },
+  "अब": {
+    "transliteration": "ab",
+    "english_meaning": "Now",
+    "hindi_synonym": "इस समय",
+    "part_of_speech": "adverb"
+  },
+  "अभय": {
+    "transliteration": "abhay",
+    "english_meaning": "Fearless",
+    "hindi_synonym": "निडर",
+    "part_of_speech": "adj"
+  },
+  "अमन": {
+    "transliteration": "aman",
+    "english_meaning": "Peace",
+    "hindi_synonym": "शांति",
+    "part_of_speech": "noun"
+  },
+  "अमर": {
+    "transliteration": "amar",
+    "english_meaning": "Immortal, forever",
+    "hindi_synonym": "अविनाशी",
+    "part_of_speech": "adj"
+  },
+  "अमीर": {
+    "transliteration": "ameer",
+    "english_meaning": "Rich, wealthy",
+    "hindi_synonym": "धनी",
+    "part_of_speech": "adj"
+  },
+  "असल": {
+    "transliteration": "asal",
+    "english_meaning": "Real, original",
+    "hindi_synonym": "सच्चा",
+    "part_of_speech": "adj"
+  },
+  "आँख": {
+    "transliteration": "aankh",
+    "english_meaning": "Eye",
+    "hindi_synonym": "नयन",
+    "part_of_speech": "noun"
+  },
+  "आकाश": {
+    "transliteration": "aakash",
+    "english_meaning": "Sky",
+    "hindi_synonym": "गगन",
+    "part_of_speech": "noun"
+  },
+  "आग": {
+    "transliteration": "aag",
+    "english_meaning": "Fire",
+    "hindi_synonym": "अग्नि",
+    "part_of_speech": "noun"
+  },
+  "आदत": {
+    "transliteration": "aadat",
+    "english_meaning": "Habit",
+    "hindi_synonym": "स्वभाव",
+    "part_of_speech": "noun"
+  },
+  "आदर": {
+    "transliteration": "aadar",
+    "english_meaning": "Respect",
+    "hindi_synonym": "सम्मान",
+    "part_of_speech": "noun"
+  },
+  "आना": {
+    "transliteration": "aana",
+    "english_meaning": "To come",
+    "hindi_synonym": "पधारना",
+    "part_of_speech": "verb"
+  },
+  "आम": {
+    "transliteration": "aam",
+    "english_meaning": "Mango, or common",
+    "hindi_synonym": "रसाल",
+    "part_of_speech": "noun"
+  },
+  "आमद": {
+    "transliteration": "aamad",
+    "english_meaning": "Arrival, income",
+    "hindi_synonym": "आगमन",
+    "part_of_speech": "noun"
+  },
+  "आरती": {
+    "transliteration": "aarti",
+    "english_meaning": "Lamp prayer song",
+    "hindi_synonym": "प्रार्थना",
+    "part_of_speech": "noun"
+  },
+  "आराम": {
+    "transliteration": "aaraam",
+    "english_meaning": "Rest, comfort",
+    "hindi_synonym": "चैन",
+    "part_of_speech": "noun"
+  },
+  "आलसी": {
+    "transliteration": "aalsi",
+    "english_meaning": "Lazy",
+    "hindi_synonym": "सुस्त",
+    "part_of_speech": "adj"
+  },
+  "आवाज": {
+    "transliteration": "aawaaz",
+    "english_meaning": "Voice, sound",
+    "hindi_synonym": "ध्वनि",
+    "part_of_speech": "noun"
+  },
+  "आशा": {
+    "transliteration": "aashaa",
+    "english_meaning": "Hope",
+    "hindi_synonym": "उम्मीद",
+    "part_of_speech": "noun"
+  },
+  "आस": {
+    "transliteration": "aas",
+    "english_meaning": "Hope",
+    "hindi_synonym": "उम्मीद",
+    "part_of_speech": "noun"
+  },
+  "आसपास": {
+    "transliteration": "aaspaas",
+    "english_meaning": "Nearby, around",
+    "hindi_synonym": "समीप",
+    "part_of_speech": "adverb"
+  },
+  "आसमान": {
+    "transliteration": "aasmaan",
+    "english_meaning": "Sky",
+    "hindi_synonym": "आकाश",
+    "part_of_speech": "noun"
+  },
+  "आसमानी": {
+    "transliteration": "aasmaani",
+    "english_meaning": "Sky blue",
+    "hindi_synonym": "नीला",
+    "part_of_speech": "adj"
+  },
+  "आहार": {
+    "transliteration": "aahaar",
+    "english_meaning": "Diet, food",
+    "hindi_synonym": "भोजन",
+    "part_of_speech": "noun"
+  },
+  "इनाम": {
+    "transliteration": "inaam",
+    "english_meaning": "Prize, reward",
+    "hindi_synonym": "पुरस्कार",
+    "part_of_speech": "noun"
+  },
+  "इमली": {
+    "transliteration": "imli",
+    "english_meaning": "Tamarind",
+    "hindi_synonym": "खट्टी फली",
+    "part_of_speech": "noun"
+  },
+  "ईख": {
+    "transliteration": "eekh",
+    "english_meaning": "Sugarcane",
+    "hindi_synonym": "गन्ना",
+    "part_of_speech": "noun"
+  },
+  "उदय": {
+    "transliteration": "uday",
+    "english_meaning": "Sunrise, rise",
+    "hindi_synonym": "उगना",
+    "part_of_speech": "noun"
+  },
+  "उन": {
+    "transliteration": "un",
+    "english_meaning": "Those, their",
+    "hindi_synonym": "वे",
+    "part_of_speech": "pronoun"
+  },
+  "उपवन": {
+    "transliteration": "upvan",
+    "english_meaning": "Park, garden",
+    "hindi_synonym": "बगीचा",
+    "part_of_speech": "noun"
+  },
+  "उपहार": {
+    "transliteration": "uphaar",
+    "english_meaning": "Gift, present",
+    "hindi_synonym": "भेंट",
+    "part_of_speech": "noun"
+  },
+  "उमा": {
+    "transliteration": "umaa",
+    "english_meaning": "Light, Goddess Parvati",
+    "hindi_synonym": "पार्वती",
+    "part_of_speech": "noun"
+  },
+  "ऊँट": {
+    "transliteration": "oont",
+    "english_meaning": "Camel",
+    "hindi_synonym": "रेगिस्तान का जहाज़",
+    "part_of_speech": "noun"
+  },
+  "ऋषि": {
+    "transliteration": "rishi",
+    "english_meaning": "Wise sage",
+    "hindi_synonym": "मुनि",
+    "part_of_speech": "noun"
+  },
+  "एक": {
+    "transliteration": "ek",
+    "english_meaning": "One (1)",
+    "hindi_synonym": "१",
+    "part_of_speech": "number"
+  },
+  "एकता": {
+    "transliteration": "ektaa",
+    "english_meaning": "Unity",
+    "hindi_synonym": "संगठन",
+    "part_of_speech": "noun"
+  },
+  "ओस": {
+    "transliteration": "os",
+    "english_meaning": "Morning dew",
+    "hindi_synonym": "शबनम",
+    "part_of_speech": "noun"
+  },
+  "कंगन": {
+    "transliteration": "kangan",
+    "english_meaning": "Bracelet, bangle",
+    "hindi_synonym": "चूड़ी",
+    "part_of_speech": "noun"
+  },
+  "कक्षा": {
+    "transliteration": "kakshaa",
+    "english_meaning": "Classroom",
+    "hindi_synonym": "वर्ग",
+    "part_of_speech": "noun"
+  },
+  "कछुआ": {
+    "transliteration": "kachhuaa",
+    "english_meaning": "Turtle, tortoise",
+    "hindi_synonym": "कूर्म",
+    "part_of_speech": "noun"
+  },
+  "कटहल": {
+    "transliteration": "katahal",
+    "english_meaning": "Jackfruit",
+    "hindi_synonym": "बड़ा फल",
+    "part_of_speech": "noun"
+  },
+  "कड़क": {
+    "transliteration": "kadak",
+    "english_meaning": "Strong, crisp",
+    "hindi_synonym": "सख्त",
+    "part_of_speech": "adj"
+  },
+  "कड़ा": {
+    "transliteration": "kadaa",
+    "english_meaning": "Hard, or bangle",
+    "hindi_synonym": "कठोर",
+    "part_of_speech": "adj"
+  },
+  "कण": {
+    "transliteration": "kan",
+    "english_meaning": "Tiny particle, grain",
+    "hindi_synonym": "दाना",
+    "part_of_speech": "noun"
+  },
+  "कतार": {
+    "transliteration": "kataar",
+    "english_meaning": "Line, queue",
+    "hindi_synonym": "पंक्ति",
+    "part_of_speech": "noun"
+  },
+  "कथन": {
+    "transliteration": "kathan",
+    "english_meaning": "Statement, saying",
+    "hindi_synonym": "वचन",
+    "part_of_speech": "noun"
+  },
+  "कथा": {
+    "transliteration": "kathaa",
+    "english_meaning": "Story, tale",
+    "hindi_synonym": "कहानी",
+    "part_of_speech": "noun"
+  },
+  "कदम": {
+    "transliteration": "kadam",
+    "english_meaning": "Step",
+    "hindi_synonym": "पग",
+    "part_of_speech": "noun"
+  },
+  "कपट": {
+    "transliteration": "kapat",
+    "english_meaning": "Deceit, trick",
+    "hindi_synonym": "छल",
+    "part_of_speech": "noun"
+  },
+  "कब": {
+    "transliteration": "kab",
+    "english_meaning": "When?",
+    "hindi_synonym": "किस समय",
+    "part_of_speech": "adverb"
+  },
+  "कबड्डी": {
+    "transliteration": "kabaddi",
+    "english_meaning": "Kabaddi tag game",
+    "hindi_synonym": "खेल",
+    "part_of_speech": "noun"
+  },
+  "कम": {
+    "transliteration": "kam",
+    "english_meaning": "Less, few",
+    "hindi_synonym": "थोड़ा",
+    "part_of_speech": "adj"
+  },
+  "कमर": {
+    "transliteration": "kamar",
+    "english_meaning": "Waist",
+    "hindi_synonym": "कटि",
+    "part_of_speech": "noun"
+  },
+  "कमल": {
+    "transliteration": "kamal",
+    "english_meaning": "Lotus flower",
+    "hindi_synonym": "पंकज",
+    "part_of_speech": "noun"
+  },
+  "कमान": {
+    "transliteration": "kamaan",
+    "english_meaning": "Bow, command",
+    "hindi_synonym": "धनुष",
+    "part_of_speech": "noun"
+  },
+  "कमाल": {
+    "transliteration": "kamaal",
+    "english_meaning": "Amazing, wonder",
+    "hindi_synonym": "अद्भुत",
+    "part_of_speech": "noun"
+  },
+  "कर": {
+    "transliteration": "kar",
+    "english_meaning": "Do, or hand",
+    "hindi_synonym": "हाथ",
+    "part_of_speech": "verb"
+  },
+  "करम": {
+    "transliteration": "karam",
+    "english_meaning": "Deed, kindness",
+    "hindi_synonym": "कर्म",
+    "part_of_speech": "noun"
+  },
+  "करेला": {
+    "transliteration": "karelaa",
+    "english_meaning": "Bitter gourd",
+    "hindi_synonym": "सब्ज़ी",
+    "part_of_speech": "noun"
+  },
+  "कल": {
+    "transliteration": "kal",
+    "english_meaning": "Tomorrow or yesterday",
+    "hindi_synonym": "बीता/आने वाला दिन",
+    "part_of_speech": "adverb"
+  },
+  "कलम": {
+    "transliteration": "kalam",
+    "english_meaning": "Pen",
+    "hindi_synonym": "लेखनी",
+    "part_of_speech": "noun"
+  },
+  "कलश": {
+    "transliteration": "kalash",
+    "english_meaning": "Sacred water pot",
+    "hindi_synonym": "घड़ा",
+    "part_of_speech": "noun"
+  },
+  "कलाकार": {
+    "transliteration": "kalaakaar",
+    "english_meaning": "Artist",
+    "hindi_synonym": "शिल्पकार",
+    "part_of_speech": "noun"
+  },
+  "कली": {
+    "transliteration": "kali",
+    "english_meaning": "Flower bud",
+    "hindi_synonym": "कोंपल",
+    "part_of_speech": "noun"
+  },
+  "कवि": {
+    "transliteration": "kavi",
+    "english_meaning": "Poet",
+    "hindi_synonym": "लेखक",
+    "part_of_speech": "noun"
+  },
+  "कविता": {
+    "transliteration": "kavitaa",
+    "english_meaning": "Poem",
+    "hindi_synonym": "पद्य",
+    "part_of_speech": "noun"
+  },
+  "कश्ती": {
+    "transliteration": "kashti",
+    "english_meaning": "Boat",
+    "hindi_synonym": "नाव",
+    "part_of_speech": "noun"
+  },
+  "कस": {
+    "transliteration": "kas",
+    "english_meaning": "Tighten",
+    "hindi_synonym": "बांधना",
+    "part_of_speech": "verb"
+  },
+  "कसरत": {
+    "transliteration": "kasrat",
+    "english_meaning": "Exercise, workout",
+    "hindi_synonym": "व्यायाम",
+    "part_of_speech": "noun"
+  },
+  "कहकर": {
+    "transliteration": "kahkar",
+    "english_meaning": "After saying",
+    "hindi_synonym": "बोलकर",
+    "part_of_speech": "adv"
+  },
+  "कहना": {
+    "transliteration": "kahnaa",
+    "english_meaning": "To say, tell",
+    "hindi_synonym": "बोलना",
+    "part_of_speech": "verb"
+  },
+  "कहर": {
+    "transliteration": "kahar",
+    "english_meaning": "Big trouble, storm",
+    "hindi_synonym": "आफ़त",
+    "part_of_speech": "noun"
+  },
+  "कहाँ": {
+    "transliteration": "kahaan",
+    "english_meaning": "Where?",
+    "hindi_synonym": "किस जगह",
+    "part_of_speech": "adverb"
+  },
+  "कहानी": {
+    "transliteration": "kahaani",
+    "english_meaning": "Story",
+    "hindi_synonym": "कथा",
+    "part_of_speech": "noun"
+  },
+  "कागज": {
+    "transliteration": "kaagaz",
+    "english_meaning": "Paper",
+    "hindi_synonym": "पन्ना",
+    "part_of_speech": "noun"
+  },
+  "काजल": {
+    "transliteration": "kaajal",
+    "english_meaning": "Kohl eyeliner",
+    "hindi_synonym": "सुरमा",
+    "part_of_speech": "noun"
+  },
+  "कान": {
+    "transliteration": "kaan",
+    "english_meaning": "Ear",
+    "hindi_synonym": "श्रवण",
+    "part_of_speech": "noun"
+  },
+  "काम": {
+    "transliteration": "kaam",
+    "english_meaning": "Work, task",
+    "hindi_synonym": "कार्य",
+    "part_of_speech": "noun"
+  },
+  "कायर": {
+    "transliteration": "kaayar",
+    "english_meaning": "Cowardly",
+    "hindi_synonym": "डरपोक",
+    "part_of_speech": "adj"
+  },
+  "कार": {
+    "transliteration": "kaar",
+    "english_meaning": "Car",
+    "hindi_synonym": "गाड़ी",
+    "part_of_speech": "noun"
+  },
+  "काल": {
+    "transliteration": "kaal",
+    "english_meaning": "Time, era",
+    "hindi_synonym": "समय",
+    "part_of_speech": "noun"
+  },
+  "काला": {
+    "transliteration": "kala",
+    "english_meaning": "Black",
+    "hindi_synonym": "श्याम",
+    "part_of_speech": "adj"
+  },
+  "कालाजाम": {
+    "transliteration": "kaalaajaam",
+    "english_meaning": "Sweet syrup ball",
+    "hindi_synonym": "मिठाई",
+    "part_of_speech": "noun"
+  },
+  "किताब": {
+    "transliteration": "kitaab",
+    "english_meaning": "Book",
+    "hindi_synonym": "पुस्तक",
+    "part_of_speech": "noun"
+  },
+  "किरण": {
+    "transliteration": "kiran",
+    "english_meaning": "Ray of light",
+    "hindi_synonym": "रश्मि",
+    "part_of_speech": "noun"
+  },
+  "किसान": {
+    "transliteration": "kisaan",
+    "english_meaning": "Farmer",
+    "hindi_synonym": "कृषक",
+    "part_of_speech": "noun"
+  },
+  "कीमती": {
+    "transliteration": "keemti",
+    "english_meaning": "Valuable, precious",
+    "hindi_synonym": "मूल्यवान",
+    "part_of_speech": "adj"
+  },
+  "कुछ": {
+    "transliteration": "kuchh",
+    "english_meaning": "Some, a little",
+    "hindi_synonym": "थोड़ा",
+    "part_of_speech": "pronoun"
+  },
+  "कुर्सी": {
+    "transliteration": "kursi",
+    "english_meaning": "Chair",
+    "hindi_synonym": "आसन",
+    "part_of_speech": "noun"
+  },
+  "कुल": {
+    "transliteration": "kul",
+    "english_meaning": "Total, family",
+    "hindi_synonym": "समग्र",
+    "part_of_speech": "adj"
+  },
+  "कुस्ती": {
+    "transliteration": "kusti",
+    "english_meaning": "Wrestling (variant)",
+    "hindi_synonym": "दंगल",
+    "part_of_speech": "noun"
+  },
+  "केला": {
+    "transliteration": "kelaa",
+    "english_meaning": "Banana",
+    "hindi_synonym": "कदली",
+    "part_of_speech": "noun"
+  },
+  "कोना": {
+    "transliteration": "konaa",
+    "english_meaning": "Corner",
+    "hindi_synonym": "मोड़",
+    "part_of_speech": "noun"
+  },
+  "कोमल": {
+    "transliteration": "komal",
+    "english_meaning": "Soft, tender",
+    "hindi_synonym": "नरम",
+    "part_of_speech": "adj"
+  },
+  "कोयल": {
+    "transliteration": "koyal",
+    "english_meaning": "Cuckoo bird",
+    "hindi_synonym": "पिक",
+    "part_of_speech": "noun"
+  },
+  "कौवा": {
+    "transliteration": "kauwaa",
+    "english_meaning": "Crow",
+    "hindi_synonym": "काग",
+    "part_of_speech": "noun"
+  },
+  "क्रिकेट": {
+    "transliteration": "kriket",
+    "english_meaning": "Cricket sport",
+    "hindi_synonym": "खेल",
+    "part_of_speech": "noun"
+  },
+  "क्षमा": {
+    "transliteration": "kshamaa",
+    "english_meaning": "Forgiveness",
+    "hindi_synonym": "माफ़ी",
+    "part_of_speech": "noun"
+  },
+  "खटिया": {
+    "transliteration": "khatiyaa",
+    "english_meaning": "Woven cot",
+    "hindi_synonym": "चारपाई",
+    "part_of_speech": "noun"
+  },
+  "खाना": {
+    "transliteration": "khana",
+    "english_meaning": "Food, to eat",
+    "hindi_synonym": "भोजन",
+    "part_of_speech": "noun"
+  },
+  "खिड़की": {
+    "transliteration": "khidki",
+    "english_meaning": "Window",
+    "hindi_synonym": "झरोखा",
+    "part_of_speech": "noun"
+  },
+  "खीर": {
+    "transliteration": "kheer",
+    "english_meaning": "Rice pudding",
+    "hindi_synonym": "पायस",
+    "part_of_speech": "noun"
+  },
+  "खेत": {
+    "transliteration": "khet",
+    "english_meaning": "Farm, field",
+    "hindi_synonym": "भूमि",
+    "part_of_speech": "noun"
+  },
+  "खेल": {
+    "transliteration": "khel",
+    "english_meaning": "Game, sport",
+    "hindi_synonym": "क्रीड़ा",
+    "part_of_speech": "noun"
+  },
+  "खोना": {
+    "transliteration": "khonaa",
+    "english_meaning": "To lose",
+    "hindi_synonym": "गुम होना",
+    "part_of_speech": "verb"
+  },
+  "गगन": {
+    "transliteration": "gagan",
+    "english_meaning": "Sky",
+    "hindi_synonym": "आसमान",
+    "part_of_speech": "noun"
+  },
+  "गदा": {
+    "transliteration": "gadaa",
+    "english_meaning": "Mace",
+    "hindi_synonym": "हथियार",
+    "part_of_speech": "noun"
+  },
+  "गन": {
+    "transliteration": "gan",
+    "english_meaning": "Count, group",
+    "hindi_synonym": "समूह",
+    "part_of_speech": "noun"
+  },
+  "गन्ना": {
+    "transliteration": "gannaa",
+    "english_meaning": "Sugarcane",
+    "hindi_synonym": "ईख",
+    "part_of_speech": "noun"
+  },
+  "गप": {
+    "transliteration": "gap",
+    "english_meaning": "Friendly chat",
+    "hindi_synonym": "बातचीत",
+    "part_of_speech": "noun"
+  },
+  "गम": {
+    "transliteration": "gam",
+    "english_meaning": "Sadness",
+    "hindi_synonym": "दुख",
+    "part_of_speech": "noun"
+  },
+  "गमला": {
+    "transliteration": "gamlaa",
+    "english_meaning": "Flowerpot",
+    "hindi_synonym": "पात्र",
+    "part_of_speech": "noun"
+  },
+  "गरम": {
+    "transliteration": "garam",
+    "english_meaning": "Hot, warm",
+    "hindi_synonym": "उष्ण",
+    "part_of_speech": "adj"
+  },
+  "गरीब": {
+    "transliteration": "gareeb",
+    "english_meaning": "Poor",
+    "hindi_synonym": "निर्धन",
+    "part_of_speech": "adj"
+  },
+  "गर्मी": {
+    "transliteration": "garmi",
+    "english_meaning": "Summer, warmth",
+    "hindi_synonym": "ग्रीष्म",
+    "part_of_speech": "noun"
+  },
+  "गली": {
+    "transliteration": "gali",
+    "english_meaning": "Lane, alley",
+    "hindi_synonym": "सँकरी राह",
+    "part_of_speech": "noun"
+  },
+  "गाँव": {
+    "transliteration": "gaanv",
+    "english_meaning": "Village",
+    "hindi_synonym": "ग्राम",
+    "part_of_speech": "noun"
+  },
+  "गागर": {
+    "transliteration": "gaagar",
+    "english_meaning": "Water pitcher",
+    "hindi_synonym": "मटका",
+    "part_of_speech": "noun"
+  },
+  "गाजर": {
+    "transliteration": "gaajar",
+    "english_meaning": "Carrot",
+    "hindi_synonym": "लाल जड़",
+    "part_of_speech": "noun"
+  },
+  "गाना": {
+    "transliteration": "gana",
+    "english_meaning": "Song, to sing",
+    "hindi_synonym": "गीत",
+    "part_of_speech": "noun"
+  },
+  "गाय": {
+    "transliteration": "gai",
+    "english_meaning": "Cow",
+    "hindi_synonym": "गौ",
+    "part_of_speech": "noun"
+  },
+  "गिन": {
+    "transliteration": "gin",
+    "english_meaning": "Count",
+    "hindi_synonym": "गिनती कर",
+    "part_of_speech": "verb"
+  },
+  "गिर": {
+    "transliteration": "gir",
+    "english_meaning": "Fall down",
+    "hindi_synonym": "नीचे आ",
+    "part_of_speech": "verb"
+  },
+  "गिलास": {
+    "transliteration": "gilaas",
+    "english_meaning": "Drinking glass",
+    "hindi_synonym": "पात्र",
+    "part_of_speech": "noun"
+  },
+  "गीत": {
+    "transliteration": "geet",
+    "english_meaning": "Song",
+    "hindi_synonym": "गाना",
+    "part_of_speech": "noun"
+  },
+  "गीली": {
+    "transliteration": "geeli",
+    "english_meaning": "Wet",
+    "hindi_synonym": "नम",
+    "part_of_speech": "adj"
+  },
+  "गुड़": {
+    "transliteration": "gud",
+    "english_meaning": "Jaggery",
+    "hindi_synonym": "मीठा",
+    "part_of_speech": "noun"
+  },
+  "गुड़िया": {
+    "transliteration": "gudiyaa",
+    "english_meaning": "Doll",
+    "hindi_synonym": "खिलौना",
+    "part_of_speech": "noun"
+  },
+  "गुण": {
+    "transliteration": "gun",
+    "english_meaning": "Good quality, talent",
+    "hindi_synonym": "खूबी",
+    "part_of_speech": "noun"
+  },
+  "गुब्बारा": {
+    "transliteration": "gubbaaraa",
+    "english_meaning": "Balloon",
+    "hindi_synonym": "हवा भरा थैला",
+    "part_of_speech": "noun"
+  },
+  "गुरुवार": {
+    "transliteration": "guruvaar",
+    "english_meaning": "Thursday",
+    "hindi_synonym": "वीरवार",
+    "part_of_speech": "noun"
+  },
+  "गुलाब": {
+    "transliteration": "gulaab",
+    "english_meaning": "Rose flower",
+    "hindi_synonym": "पुष्प",
+    "part_of_speech": "noun"
+  },
+  "गौरव": {
+    "transliteration": "gaurav",
+    "english_meaning": "Pride, honor",
+    "hindi_synonym": "शान",
+    "part_of_speech": "noun"
+  },
+  "ग्राम": {
+    "transliteration": "graam",
+    "english_meaning": "Village",
+    "hindi_synonym": "गाँव",
+    "part_of_speech": "noun"
+  },
+  "घट": {
+    "transliteration": "ghat",
+    "english_meaning": "Clay pot",
+    "hindi_synonym": "घड़ा",
+    "part_of_speech": "noun"
+  },
+  "घटना": {
+    "transliteration": "ghatnaa",
+    "english_meaning": "Event, or decrease",
+    "hindi_synonym": "बात",
+    "part_of_speech": "noun"
+  },
+  "घड़ा": {
+    "transliteration": "ghadaa",
+    "english_meaning": "Clay water pot",
+    "hindi_synonym": "मटका",
+    "part_of_speech": "noun"
+  },
+  "घर": {
+    "transliteration": "ghar",
+    "english_meaning": "House, home",
+    "hindi_synonym": "मकान",
+    "part_of_speech": "noun"
+  },
+  "घायल": {
+    "transliteration": "ghaayal",
+    "english_meaning": "Hurt, injured",
+    "hindi_synonym": "ज़ख्मी",
+    "part_of_speech": "adj"
+  },
+  "घाव": {
+    "transliteration": "ghaav",
+    "english_meaning": "Wound, scrape",
+    "hindi_synonym": "चोट",
+    "part_of_speech": "noun"
+  },
+  "घोड़ा": {
+    "transliteration": "ghodaa",
+    "english_meaning": "Horse",
+    "hindi_synonym": "अश्व",
+    "part_of_speech": "noun"
+  },
+  "चंचल": {
+    "transliteration": "chanchal",
+    "english_meaning": "Playful, restless",
+    "hindi_synonym": "नटखट",
+    "part_of_speech": "adj"
+  },
+  "चख": {
+    "transliteration": "chakh",
+    "english_meaning": "Taste",
+    "hindi_synonym": "स्वाद ले",
+    "part_of_speech": "verb"
+  },
+  "चटपट": {
+    "transliteration": "chatpat",
+    "english_meaning": "Tangy, snappy",
+    "hindi_synonym": "जल्दी",
+    "part_of_speech": "adverb"
+  },
+  "चढ़": {
+    "transliteration": "chadh",
+    "english_meaning": "Climb up",
+    "hindi_synonym": "ऊपर जा",
+    "part_of_speech": "verb"
+  },
+  "चढ़ना": {
+    "transliteration": "chadhnaa",
+    "english_meaning": "To climb",
+    "hindi_synonym": "ऊपर जाना",
+    "part_of_speech": "verb"
+  },
+  "चतुर": {
+    "transliteration": "chatur",
+    "english_meaning": "Clever, smart",
+    "hindi_synonym": "होशियार",
+    "part_of_speech": "adj"
+  },
+  "चमक": {
+    "transliteration": "chamak",
+    "english_meaning": "Shine, sparkle",
+    "hindi_synonym": "रोशनी",
+    "part_of_speech": "noun"
+  },
+  "चमकना": {
+    "transliteration": "chamaknaa",
+    "english_meaning": "To shine, sparkle",
+    "hindi_synonym": "दमकना",
+    "part_of_speech": "verb"
+  },
+  "चमकीला": {
+    "transliteration": "chamkeelaa",
+    "english_meaning": "Shiny, bright",
+    "hindi_synonym": "उज्ज्वल",
+    "part_of_speech": "adj"
+  },
+  "चमचम": {
+    "transliteration": "chamcham",
+    "english_meaning": "Sparkling, a sweet",
+    "hindi_synonym": "जगमग",
+    "part_of_speech": "noun"
+  },
+  "चमन": {
+    "transliteration": "chaman",
+    "english_meaning": "Garden",
+    "hindi_synonym": "बगीचा",
+    "part_of_speech": "noun"
+  },
+  "चम्मच": {
+    "transliteration": "chammach",
+    "english_meaning": "Spoon",
+    "hindi_synonym": "करछी",
+    "part_of_speech": "noun"
+  },
+  "चयन": {
+    "transliteration": "chayan",
+    "english_meaning": "Choice, selection",
+    "hindi_synonym": "चुनाव",
+    "part_of_speech": "noun"
+  },
+  "चल": {
+    "transliteration": "chal",
+    "english_meaning": "Walk, move, come on",
+    "hindi_synonym": "घूम",
+    "part_of_speech": "verb"
+  },
+  "चलकर": {
+    "transliteration": "chalkar",
+    "english_meaning": "By walking",
+    "hindi_synonym": "पैदल",
+    "part_of_speech": "adv"
+  },
+  "चलना": {
+    "transliteration": "chalnaa",
+    "english_meaning": "To walk",
+    "hindi_synonym": "घूमना",
+    "part_of_speech": "verb"
+  },
+  "चलाक": {
+    "transliteration": "chalaak",
+    "english_meaning": "Clever, smart",
+    "hindi_synonym": "चतुर",
+    "part_of_speech": "adj"
+  },
+  "चश्मा": {
+    "transliteration": "chashmaa",
+    "english_meaning": "Eyeglasses",
+    "hindi_synonym": "ऐनक",
+    "part_of_speech": "noun"
+  },
+  "चहक": {
+    "transliteration": "chahak",
+    "english_meaning": "Chirp, giggle",
+    "hindi_synonym": "कलरव",
+    "part_of_speech": "noun"
+  },
+  "चहकना": {
+    "transliteration": "chahaknaa",
+    "english_meaning": "To chirp happily",
+    "hindi_synonym": "कूजना",
+    "part_of_speech": "verb"
+  },
+  "चहल": {
+    "transliteration": "chahal",
+    "english_meaning": "Lively buzz",
+    "hindi_synonym": "रौनक",
+    "part_of_speech": "noun"
+  },
+  "चहलपहल": {
+    "transliteration": "chahalpahal",
+    "english_meaning": "Bustle, lively crowd",
+    "hindi_synonym": "रौनक",
+    "part_of_speech": "noun"
+  },
+  "चाँद": {
+    "transliteration": "chaand",
+    "english_meaning": "Moon",
+    "hindi_synonym": "चंद्रमा",
+    "part_of_speech": "noun"
+  },
+  "चाचा": {
+    "transliteration": "chaacha",
+    "english_meaning": "Paternal uncle",
+    "hindi_synonym": "पिता के भाई",
+    "part_of_speech": "noun"
+  },
+  "चाची": {
+    "transliteration": "chaachi",
+    "english_meaning": "Paternal aunt",
+    "hindi_synonym": "चाचा की पत्नी",
+    "part_of_speech": "noun"
+  },
+  "चादर": {
+    "transliteration": "chaadar",
+    "english_meaning": "Bedsheet, shawl",
+    "hindi_synonym": "ओढ़नी",
+    "part_of_speech": "noun"
+  },
+  "चाबी": {
+    "transliteration": "chaabi",
+    "english_meaning": "Key",
+    "hindi_synonym": "कुंजी",
+    "part_of_speech": "noun"
+  },
+  "चाय": {
+    "transliteration": "chai",
+    "english_meaning": "Tea",
+    "hindi_synonym": "पेय",
+    "part_of_speech": "noun"
+  },
+  "चार": {
+    "transliteration": "chaar",
+    "english_meaning": "Four (4)",
+    "hindi_synonym": "४",
+    "part_of_speech": "number"
+  },
+  "चाल": {
+    "transliteration": "chaal",
+    "english_meaning": "Walk, move, trick",
+    "hindi_synonym": "गति",
+    "part_of_speech": "noun"
+  },
+  "चालक": {
+    "transliteration": "chaalak",
+    "english_meaning": "Driver, clever",
+    "hindi_synonym": "चतुर",
+    "part_of_speech": "noun"
+  },
+  "चावल": {
+    "transliteration": "chaawal",
+    "english_meaning": "Rice",
+    "hindi_synonym": "अक्षत",
+    "part_of_speech": "noun"
+  },
+  "चाहत": {
+    "transliteration": "chaahat",
+    "english_meaning": "Wish, fondness",
+    "hindi_synonym": "इच्छा",
+    "part_of_speech": "noun"
+  },
+  "चिट्ठी": {
+    "transliteration": "chitthi",
+    "english_meaning": "Letter",
+    "hindi_synonym": "पत्र",
+    "part_of_speech": "noun"
+  },
+  "चिड़िया": {
+    "transliteration": "chidiya",
+    "english_meaning": "Little bird",
+    "hindi_synonym": "पक्षी",
+    "part_of_speech": "noun"
+  },
+  "चित्र": {
+    "transliteration": "chitra",
+    "english_meaning": "Picture, drawing",
+    "hindi_synonym": "तस्वीर",
+    "part_of_speech": "noun"
+  },
+  "चीज": {
+    "transliteration": "cheez",
+    "english_meaning": "Thing, item",
+    "hindi_synonym": "वस्तु",
+    "part_of_speech": "noun"
+  },
+  "चीनी": {
+    "transliteration": "cheeni",
+    "english_meaning": "Sugar",
+    "hindi_synonym": "शक्कर",
+    "part_of_speech": "noun"
+  },
+  "चुन": {
+    "transliteration": "chun",
+    "english_meaning": "Choose, pick",
+    "hindi_synonym": "छांट",
+    "part_of_speech": "verb"
+  },
+  "चुप": {
+    "transliteration": "chup",
+    "english_meaning": "Quiet, silent",
+    "hindi_synonym": "मौन",
+    "part_of_speech": "adj"
+  },
+  "चूहा": {
+    "transliteration": "choohaa",
+    "english_meaning": "Mouse, rat",
+    "hindi_synonym": "मूषक",
+    "part_of_speech": "noun"
+  },
+  "चोर": {
+    "transliteration": "chor",
+    "english_meaning": "Thief",
+    "hindi_synonym": "तस्कर",
+    "part_of_speech": "noun"
+  },
+  "छत": {
+    "transliteration": "chhat",
+    "english_meaning": "Roof, terrace",
+    "hindi_synonym": "पाटन",
+    "part_of_speech": "noun"
+  },
+  "छवि": {
+    "transliteration": "chhavi",
+    "english_meaning": "Image, beauty",
+    "hindi_synonym": "रूप",
+    "part_of_speech": "noun"
+  },
+  "छाँव": {
+    "transliteration": "chhaanv",
+    "english_meaning": "Cool shade",
+    "hindi_synonym": "छाया",
+    "part_of_speech": "noun"
+  },
+  "छाता": {
+    "transliteration": "chhata",
+    "english_meaning": "Umbrella",
+    "hindi_synonym": "छतरी",
+    "part_of_speech": "noun"
+  },
+  "छाया": {
+    "transliteration": "chhaayaa",
+    "english_meaning": "Shade, shadow",
+    "hindi_synonym": "परछाई",
+    "part_of_speech": "noun"
+  },
+  "छोटा": {
+    "transliteration": "chhotaa",
+    "english_meaning": "Small, younger",
+    "hindi_synonym": "लघु",
+    "part_of_speech": "adj"
+  },
+  "जंगल": {
+    "transliteration": "jangal",
+    "english_meaning": "Forest, jungle",
+    "hindi_synonym": "वन",
+    "part_of_speech": "noun"
+  },
+  "जग": {
+    "transliteration": "jag",
+    "english_meaning": "World, or jug",
+    "hindi_synonym": "संसार",
+    "part_of_speech": "noun"
+  },
+  "जगत": {
+    "transliteration": "jagat",
+    "english_meaning": "World, universe",
+    "hindi_synonym": "संसार",
+    "part_of_speech": "noun"
+  },
+  "जगमग": {
+    "transliteration": "jagmag",
+    "english_meaning": "Twinkling, bright",
+    "hindi_synonym": "चमकता",
+    "part_of_speech": "adj"
+  },
+  "जनता": {
+    "transliteration": "jantaa",
+    "english_meaning": "People, public",
+    "hindi_synonym": "लोग",
+    "part_of_speech": "noun"
+  },
+  "जप": {
+    "transliteration": "jap",
+    "english_meaning": "Chant, prayer",
+    "hindi_synonym": "स्मरण",
+    "part_of_speech": "noun"
+  },
+  "जब": {
+    "transliteration": "jab",
+    "english_meaning": "When (as)",
+    "hindi_synonym": "जिस समय",
+    "part_of_speech": "adverb"
+  },
+  "जमना": {
+    "transliteration": "jamnaa",
+    "english_meaning": "To freeze, set",
+    "hindi_synonym": "ठहरना",
+    "part_of_speech": "verb"
+  },
+  "जमा": {
+    "transliteration": "jamaa",
+    "english_meaning": "Add, collect, deposit",
+    "hindi_synonym": "इकट्ठा",
+    "part_of_speech": "verb"
+  },
+  "जमीन": {
+    "transliteration": "zameen",
+    "english_meaning": "Ground, land",
+    "hindi_synonym": "धरती",
+    "part_of_speech": "noun"
+  },
+  "जय": {
+    "transliteration": "jay",
+    "english_meaning": "Victory, cheer",
+    "hindi_synonym": "जीत",
+    "part_of_speech": "noun"
+  },
+  "जल": {
+    "transliteration": "jal",
+    "english_meaning": "Water",
+    "hindi_synonym": "पानी",
+    "part_of_speech": "noun"
+  },
+  "जलना": {
+    "transliteration": "jalnaa",
+    "english_meaning": "To burn, glow",
+    "hindi_synonym": "दहकना",
+    "part_of_speech": "verb"
+  },
+  "जवान": {
+    "transliteration": "jawaan",
+    "english_meaning": "Young, soldier",
+    "hindi_synonym": "युवा",
+    "part_of_speech": "noun"
+  },
+  "जवाब": {
+    "transliteration": "jawaab",
+    "english_meaning": "Answer, reply",
+    "hindi_synonym": "उत्तर",
+    "part_of_speech": "noun"
+  },
+  "जहाँ": {
+    "transliteration": "jahaan",
+    "english_meaning": "Where (at)",
+    "hindi_synonym": "जिस जगह",
+    "part_of_speech": "adverb"
+  },
+  "जहाज": {
+    "transliteration": "jahaaz",
+    "english_meaning": "Ship, plane",
+    "hindi_synonym": "पोत",
+    "part_of_speech": "noun"
+  },
+  "जात": {
+    "transliteration": "jaat",
+    "english_meaning": "Kind, type",
+    "hindi_synonym": "जाति",
+    "part_of_speech": "noun"
+  },
+  "जान": {
+    "transliteration": "jaan",
+    "english_meaning": "Life, know",
+    "hindi_synonym": "प्राण",
+    "part_of_speech": "noun"
+  },
+  "जाना": {
+    "transliteration": "jana",
+    "english_meaning": "To go",
+    "hindi_synonym": "चलना",
+    "part_of_speech": "verb"
+  },
+  "जाम": {
+    "transliteration": "jaam",
+    "english_meaning": "Traffic jam, or cup",
+    "hindi_synonym": "रुकावट",
+    "part_of_speech": "noun"
+  },
+  "जामुन": {
+    "transliteration": "jaamun",
+    "english_meaning": "Black plum fruit",
+    "hindi_synonym": "फल",
+    "part_of_speech": "noun"
+  },
+  "जाल": {
+    "transliteration": "jaal",
+    "english_meaning": "Net, web, mesh",
+    "hindi_synonym": "फंदा",
+    "part_of_speech": "noun"
+  },
+  "जाला": {
+    "transliteration": "jala",
+    "english_meaning": "Web, net",
+    "hindi_synonym": "जाल",
+    "part_of_speech": "noun"
+  },
+  "जीत": {
+    "transliteration": "jeet",
+    "english_meaning": "Victory, win",
+    "hindi_synonym": "विजय",
+    "part_of_speech": "noun"
+  },
+  "जीभ": {
+    "transliteration": "jeebh",
+    "english_meaning": "Tongue",
+    "hindi_synonym": "जिह्वा",
+    "part_of_speech": "noun"
+  },
+  "जूता": {
+    "transliteration": "jootaa",
+    "english_meaning": "Shoe",
+    "hindi_synonym": "पदत्राण",
+    "part_of_speech": "noun"
+  },
+  "जेल": {
+    "transliteration": "jel",
+    "english_meaning": "Prison",
+    "hindi_synonym": "कारागार",
+    "part_of_speech": "noun"
+  },
+  "ज्ञान": {
+    "transliteration": "gyaan",
+    "english_meaning": "Knowledge",
+    "hindi_synonym": "विद्या",
+    "part_of_speech": "noun"
+  },
+  "झंडा": {
+    "transliteration": "jhandaa",
+    "english_meaning": "Flag",
+    "hindi_synonym": "ध्वज",
+    "part_of_speech": "noun"
+  },
+  "झटपट": {
+    "transliteration": "jhatpat",
+    "english_meaning": "Quickly, right away",
+    "hindi_synonym": "तुरंत",
+    "part_of_speech": "adverb"
+  },
+  "झपट": {
+    "transliteration": "jhapat",
+    "english_meaning": "Pounce, swoop",
+    "hindi_synonym": "उछलकर पकड़ना",
+    "part_of_speech": "verb"
+  },
+  "झरना": {
+    "transliteration": "jharnaa",
+    "english_meaning": "Waterfall",
+    "hindi_synonym": "प्रपात",
+    "part_of_speech": "noun"
+  },
+  "झूल": {
+    "transliteration": "jhool",
+    "english_meaning": "Swing",
+    "hindi_synonym": "झूला",
+    "part_of_speech": "verb"
+  },
+  "टमटम": {
+    "transliteration": "tamtam",
+    "english_meaning": "Horse carriage",
+    "hindi_synonym": "ताँगा",
+    "part_of_speech": "noun"
+  },
+  "टिकट": {
+    "transliteration": "tikat",
+    "english_meaning": "Ticket",
+    "hindi_synonym": "प्रवेश पत्र",
+    "part_of_speech": "noun"
+  },
+  "टोकरी": {
+    "transliteration": "tokri",
+    "english_meaning": "Basket",
+    "hindi_synonym": "डलिया",
+    "part_of_speech": "noun"
+  },
+  "टोपी": {
+    "transliteration": "topi",
+    "english_meaning": "Cap, hat",
+    "hindi_synonym": "शिरोवस्त्र",
+    "part_of_speech": "noun"
+  },
+  "ठंडा": {
+    "transliteration": "thandaa",
+    "english_meaning": "Cool, cold",
+    "hindi_synonym": "शीतल",
+    "part_of_speech": "adj"
+  },
+  "ठेला": {
+    "transliteration": "thelaa",
+    "english_meaning": "Pushcart",
+    "hindi_synonym": "गाड़ी",
+    "part_of_speech": "noun"
+  },
+  "डंडा": {
+    "transliteration": "dandaa",
+    "english_meaning": "Stick",
+    "hindi_synonym": "लाठी",
+    "part_of_speech": "noun"
+  },
+  "डर": {
+    "transliteration": "dar",
+    "english_meaning": "Fear",
+    "hindi_synonym": "भय",
+    "part_of_speech": "noun"
+  },
+  "डोर": {
+    "transliteration": "dor",
+    "english_meaning": "String, kite thread",
+    "hindi_synonym": "धागा",
+    "part_of_speech": "noun"
+  },
+  "तट": {
+    "transliteration": "tat",
+    "english_meaning": "River bank, shore",
+    "hindi_synonym": "किनारा",
+    "part_of_speech": "noun"
+  },
+  "तन": {
+    "transliteration": "tan",
+    "english_meaning": "Body",
+    "hindi_synonym": "शरीर",
+    "part_of_speech": "noun"
+  },
+  "तप": {
+    "transliteration": "tap",
+    "english_meaning": "Heat, meditation",
+    "hindi_synonym": "साधना",
+    "part_of_speech": "noun"
+  },
+  "तब": {
+    "transliteration": "tab",
+    "english_meaning": "Then",
+    "hindi_synonym": "उस समय",
+    "part_of_speech": "adverb"
+  },
+  "तबला": {
+    "transliteration": "tablaa",
+    "english_meaning": "Tabla drums",
+    "hindi_synonym": "वाद्य",
+    "part_of_speech": "noun"
+  },
+  "तय": {
+    "transliteration": "tay",
+    "english_meaning": "Decided, fixed",
+    "hindi_synonym": "निश्चित",
+    "part_of_speech": "adj"
+  },
+  "तरल": {
+    "transliteration": "taral",
+    "english_meaning": "Liquid",
+    "hindi_synonym": "द्रव",
+    "part_of_speech": "adj"
+  },
+  "तल": {
+    "transliteration": "tal",
+    "english_meaning": "Bottom, surface",
+    "hindi_synonym": "सतह",
+    "part_of_speech": "noun"
+  },
+  "तलाव": {
+    "transliteration": "talaav",
+    "english_meaning": "Pond (variant)",
+    "hindi_synonym": "तालाब",
+    "part_of_speech": "noun"
+  },
+  "तवा": {
+    "transliteration": "tawaa",
+    "english_meaning": "Griddle pan",
+    "hindi_synonym": "कड़ाही",
+    "part_of_speech": "noun"
+  },
+  "तस्वीर": {
+    "transliteration": "tasveer",
+    "english_meaning": "Picture, photo",
+    "hindi_synonym": "चित्र",
+    "part_of_speech": "noun"
+  },
+  "ताक": {
+    "transliteration": "taak",
+    "english_meaning": "Shelf, or gaze",
+    "hindi_synonym": "नज़र",
+    "part_of_speech": "noun"
+  },
+  "ताकत": {
+    "transliteration": "taakat",
+    "english_meaning": "Strength, power",
+    "hindi_synonym": "शक्ति",
+    "part_of_speech": "noun"
+  },
+  "ताजा": {
+    "transliteration": "taja",
+    "english_meaning": "Fresh",
+    "hindi_synonym": "नया",
+    "part_of_speech": "adj"
+  },
+  "तार": {
+    "transliteration": "taar",
+    "english_meaning": "Wire, string",
+    "hindi_synonym": "रस्सी",
+    "part_of_speech": "noun"
+  },
+  "तारा": {
+    "transliteration": "tara",
+    "english_meaning": "Star",
+    "hindi_synonym": "नक्षत्र",
+    "part_of_speech": "noun"
+  },
+  "ताल": {
+    "transliteration": "taal",
+    "english_meaning": "Rhythm, lake",
+    "hindi_synonym": "लय",
+    "part_of_speech": "noun"
+  },
+  "ताला": {
+    "transliteration": "tala",
+    "english_meaning": "Lock",
+    "hindi_synonym": "कुंडी",
+    "part_of_speech": "noun"
+  },
+  "तालाब": {
+    "transliteration": "taalaab",
+    "english_meaning": "Pond, lake",
+    "hindi_synonym": "सरोवर",
+    "part_of_speech": "noun"
+  },
+  "तितली": {
+    "transliteration": "titli",
+    "english_meaning": "Butterfly",
+    "hindi_synonym": "पतंग",
+    "part_of_speech": "noun"
+  },
+  "तीर": {
+    "transliteration": "teer",
+    "english_meaning": "Arrow, or bank",
+    "hindi_synonym": "बाण",
+    "part_of_speech": "noun"
+  },
+  "तूर": {
+    "transliteration": "toor",
+    "english_meaning": "Pigeon pea",
+    "hindi_synonym": "अरहर",
+    "part_of_speech": "noun"
+  },
+  "तेज": {
+    "transliteration": "tej",
+    "english_meaning": "Fast, bright",
+    "hindi_synonym": "तीव्र",
+    "part_of_speech": "adj"
+  },
+  "तेल": {
+    "transliteration": "tel",
+    "english_meaning": "Oil",
+    "hindi_synonym": "चिकनाई",
+    "part_of_speech": "noun"
+  },
+  "तैर": {
+    "transliteration": "tair",
+    "english_meaning": "Swim",
+    "hindi_synonym": "तैरना",
+    "part_of_speech": "verb"
+  },
+  "तोता": {
+    "transliteration": "totaa",
+    "english_meaning": "Parrot",
+    "hindi_synonym": "शुक",
+    "part_of_speech": "noun"
+  },
+  "थकना": {
+    "transliteration": "thaknaa",
+    "english_meaning": "To get tired",
+    "hindi_synonym": "सुस्त होना",
+    "part_of_speech": "verb"
+  },
+  "थैला": {
+    "transliteration": "thailaa",
+    "english_meaning": "Cloth bag",
+    "hindi_synonym": "झोला",
+    "part_of_speech": "noun"
+  },
+  "दम": {
+    "transliteration": "dam",
+    "english_meaning": "Breath, stamina",
+    "hindi_synonym": "ताकत",
+    "part_of_speech": "noun"
+  },
+  "दमक": {
+    "transliteration": "damak",
+    "english_meaning": "Glow, gleam",
+    "hindi_synonym": "तेज",
+    "part_of_speech": "noun"
+  },
+  "दमकल": {
+    "transliteration": "damkal",
+    "english_meaning": "Fire engine",
+    "hindi_synonym": "अग्निशामक",
+    "part_of_speech": "noun"
+  },
+  "दमन": {
+    "transliteration": "daman",
+    "english_meaning": "Control, restraint",
+    "hindi_synonym": "रोकना",
+    "part_of_speech": "noun"
+  },
+  "दया": {
+    "transliteration": "dayaa",
+    "english_meaning": "Kindness, mercy",
+    "hindi_synonym": "करुणा",
+    "part_of_speech": "noun"
+  },
+  "दरवाजा": {
+    "transliteration": "darwaazaa",
+    "english_meaning": "Door",
+    "hindi_synonym": "द्वार",
+    "part_of_speech": "noun"
+  },
+  "दल": {
+    "transliteration": "dal",
+    "english_meaning": "Team, group",
+    "hindi_synonym": "समूह",
+    "part_of_speech": "noun"
+  },
+  "दवा": {
+    "transliteration": "dawaa",
+    "english_meaning": "Medicine",
+    "hindi_synonym": "औषधि",
+    "part_of_speech": "noun"
+  },
+  "दस": {
+    "transliteration": "das",
+    "english_meaning": "Ten (10)",
+    "hindi_synonym": "१०",
+    "part_of_speech": "number"
+  },
+  "दही": {
+    "transliteration": "dahi",
+    "english_meaning": "Yogurt, curd",
+    "hindi_synonym": "गोरस",
+    "part_of_speech": "noun"
+  },
+  "दाँत": {
+    "transliteration": "daant",
+    "english_meaning": "Tooth",
+    "hindi_synonym": "दंत",
+    "part_of_speech": "noun"
+  },
+  "दाता": {
+    "transliteration": "data",
+    "english_meaning": "Giver, generous",
+    "hindi_synonym": "दानी",
+    "part_of_speech": "noun"
+  },
+  "दादा": {
+    "transliteration": "daada",
+    "english_meaning": "Paternal grandfather",
+    "hindi_synonym": "पिता के पिता",
+    "part_of_speech": "noun"
+  },
+  "दादी": {
+    "transliteration": "daadi",
+    "english_meaning": "Paternal grandmother",
+    "hindi_synonym": "पिता की माँ",
+    "part_of_speech": "noun"
+  },
+  "दान": {
+    "transliteration": "daan",
+    "english_meaning": "Charity, gift",
+    "hindi_synonym": "भेंट",
+    "part_of_speech": "noun"
+  },
+  "दानव": {
+    "transliteration": "daanav",
+    "english_meaning": "Giant, demon",
+    "hindi_synonym": "राक्षस",
+    "part_of_speech": "noun"
+  },
+  "दाना": {
+    "transliteration": "dana",
+    "english_meaning": "Grain, seed",
+    "hindi_synonym": "बीज",
+    "part_of_speech": "noun"
+  },
+  "दाम": {
+    "transliteration": "daam",
+    "english_meaning": "Price, cost",
+    "hindi_synonym": "मूल्य",
+    "part_of_speech": "noun"
+  },
+  "दाल": {
+    "transliteration": "daal",
+    "english_meaning": "Lentils",
+    "hindi_synonym": "दलहन",
+    "part_of_speech": "noun"
+  },
+  "दिन": {
+    "transliteration": "din",
+    "english_meaning": "Day",
+    "hindi_synonym": "दिवस",
+    "part_of_speech": "noun"
+  },
+  "दिल": {
+    "transliteration": "dil",
+    "english_meaning": "Heart",
+    "hindi_synonym": "हृदय",
+    "part_of_speech": "noun"
+  },
+  "दिल्ली": {
+    "transliteration": "dilli",
+    "english_meaning": "Delhi (capital)",
+    "hindi_synonym": "राजधानी",
+    "part_of_speech": "noun"
+  },
+  "दिवाली": {
+    "transliteration": "diwaali",
+    "english_meaning": "Festival of lights",
+    "hindi_synonym": "दीपावली",
+    "part_of_speech": "noun"
+  },
+  "दिशा": {
+    "transliteration": "dishaa",
+    "english_meaning": "Direction",
+    "hindi_synonym": "तरफ़",
+    "part_of_speech": "noun"
+  },
+  "दीप": {
+    "transliteration": "deep",
+    "english_meaning": "Lamp, diya",
+    "hindi_synonym": "दीया",
+    "part_of_speech": "noun"
+  },
+  "दीपावली": {
+    "transliteration": "deepaavali",
+    "english_meaning": "Festival of lights",
+    "hindi_synonym": "दिवाली",
+    "part_of_speech": "noun"
+  },
+  "दुख": {
+    "transliteration": "dukh",
+    "english_meaning": "Sorrow, pain",
+    "hindi_synonym": "कष्ट",
+    "part_of_speech": "noun"
+  },
+  "दुखी": {
+    "transliteration": "dukhi",
+    "english_meaning": "Sad",
+    "hindi_synonym": "उदास",
+    "part_of_speech": "adj"
+  },
+  "दुनिया": {
+    "transliteration": "duniyaa",
+    "english_meaning": "World",
+    "hindi_synonym": "संसार",
+    "part_of_speech": "noun"
+  },
+  "दूध": {
+    "transliteration": "doodh",
+    "english_meaning": "Milk",
+    "hindi_synonym": "दुग्ध",
+    "part_of_speech": "noun"
+  },
+  "देख": {
+    "transliteration": "dekh",
+    "english_meaning": "Look, see",
+    "hindi_synonym": "निहार",
+    "part_of_speech": "verb"
+  },
+  "देर": {
+    "transliteration": "der",
+    "english_meaning": "Late, delay",
+    "hindi_synonym": "विलंब",
+    "part_of_speech": "noun"
+  },
+  "दोना": {
+    "transliteration": "donaa",
+    "english_meaning": "Leaf bowl",
+    "hindi_synonym": "कटोरी",
+    "part_of_speech": "noun"
+  },
+  "दोस्त": {
+    "transliteration": "dost",
+    "english_meaning": "Friend",
+    "hindi_synonym": "मित्र",
+    "part_of_speech": "noun"
+  },
+  "धन": {
+    "transliteration": "dhan",
+    "english_meaning": "Wealth, money",
+    "hindi_synonym": "संपत्ति",
+    "part_of_speech": "noun"
+  },
+  "धनुष": {
+    "transliteration": "dhanush",
+    "english_meaning": "Bow (archery)",
+    "hindi_synonym": "कमान",
+    "part_of_speech": "noun"
+  },
+  "धन्यवाद": {
+    "transliteration": "dhanyavaad",
+    "english_meaning": "Thank you",
+    "hindi_synonym": "शुक्रिया",
+    "part_of_speech": "noun"
+  },
+  "धमाल": {
+    "transliteration": "dhamaal",
+    "english_meaning": "Big fun, party",
+    "hindi_synonym": "धूम",
+    "part_of_speech": "noun"
+  },
+  "धरती": {
+    "transliteration": "dharti",
+    "english_meaning": "Earth, ground",
+    "hindi_synonym": "पृथ्वी",
+    "part_of_speech": "noun"
+  },
+  "धरम": {
+    "transliteration": "dharam",
+    "english_meaning": "Duty, righteousness",
+    "hindi_synonym": "कर्तव्य",
+    "part_of_speech": "noun"
+  },
+  "धाम": {
+    "transliteration": "dhaam",
+    "english_meaning": "Sacred place, home",
+    "hindi_synonym": "तीर्थ",
+    "part_of_speech": "noun"
+  },
+  "धीमी": {
+    "transliteration": "dheemi",
+    "english_meaning": "Slow, soft",
+    "hindi_synonym": "मद्धम",
+    "part_of_speech": "adj"
+  },
+  "धुन": {
+    "transliteration": "dhun",
+    "english_meaning": "Tune, melody",
+    "hindi_synonym": "सुर",
+    "part_of_speech": "noun"
+  },
+  "धुल": {
+    "transliteration": "dhul",
+    "english_meaning": "Get washed",
+    "hindi_synonym": "साफ़ होना",
+    "part_of_speech": "verb"
+  },
+  "धूप": {
+    "transliteration": "dhoop",
+    "english_meaning": "Sunlight",
+    "hindi_synonym": "रोशनी",
+    "part_of_speech": "noun"
+  },
+  "धूल": {
+    "transliteration": "dhool",
+    "english_meaning": "Dust",
+    "hindi_synonym": "मिट्टी",
+    "part_of_speech": "noun"
+  },
+  "ध्वनि": {
+    "transliteration": "dhvani",
+    "english_meaning": "Sound",
+    "hindi_synonym": "आवाज़",
+    "part_of_speech": "noun"
+  },
+  "नकल": {
+    "transliteration": "nakal",
+    "english_meaning": "Copy, imitation",
+    "hindi_synonym": "प्रतिलिपि",
+    "part_of_speech": "noun"
+  },
+  "नग": {
+    "transliteration": "nag",
+    "english_meaning": "Gem, mountain",
+    "hindi_synonym": "रत्न",
+    "part_of_speech": "noun"
+  },
+  "नगर": {
+    "transliteration": "nagar",
+    "english_meaning": "City, town",
+    "hindi_synonym": "शहर",
+    "part_of_speech": "noun"
+  },
+  "नट": {
+    "transliteration": "nat",
+    "english_meaning": "Acrobat, dancer",
+    "hindi_synonym": "कलाकार",
+    "part_of_speech": "noun"
+  },
+  "नटखट": {
+    "transliteration": "natkhat",
+    "english_meaning": "Playful, mischievous",
+    "hindi_synonym": "चंचल",
+    "part_of_speech": "adj"
+  },
+  "नदी": {
+    "transliteration": "nadi",
+    "english_meaning": "River",
+    "hindi_synonym": "सरिता",
+    "part_of_speech": "noun"
+  },
+  "नभ": {
+    "transliteration": "nabh",
+    "english_meaning": "Sky",
+    "hindi_synonym": "आकाश",
+    "part_of_speech": "noun"
+  },
+  "नम": {
+    "transliteration": "nam",
+    "english_meaning": "Damp, moist",
+    "hindi_synonym": "गीला",
+    "part_of_speech": "adj"
+  },
+  "नमक": {
+    "transliteration": "namak",
+    "english_meaning": "Salt",
+    "hindi_synonym": "लवण",
+    "part_of_speech": "noun"
+  },
+  "नमन": {
+    "transliteration": "naman",
+    "english_meaning": "Respectful bow",
+    "hindi_synonym": "प्रणाम",
+    "part_of_speech": "noun"
+  },
+  "नमस्ते": {
+    "transliteration": "namaste",
+    "english_meaning": "Hello, respectful greeting",
+    "hindi_synonym": "प्रणाम",
+    "part_of_speech": "interj"
+  },
+  "नयन": {
+    "transliteration": "nayan",
+    "english_meaning": "Eyes",
+    "hindi_synonym": "आँख",
+    "part_of_speech": "noun"
+  },
+  "नया": {
+    "transliteration": "nayaa",
+    "english_meaning": "New",
+    "hindi_synonym": "नवीन",
+    "part_of_speech": "adj"
+  },
+  "नर": {
+    "transliteration": "nar",
+    "english_meaning": "Man, person",
+    "hindi_synonym": "मनुष्य",
+    "part_of_speech": "noun"
+  },
+  "नरम": {
+    "transliteration": "naram",
+    "english_meaning": "Soft, gentle",
+    "hindi_synonym": "कोमल",
+    "part_of_speech": "adj"
+  },
+  "नल": {
+    "transliteration": "nal",
+    "english_meaning": "Water tap",
+    "hindi_synonym": "टोंटी",
+    "part_of_speech": "noun"
+  },
+  "नव": {
+    "transliteration": "nav",
+    "english_meaning": "New, or nine (9)",
+    "hindi_synonym": "नया",
+    "part_of_speech": "adj"
+  },
+  "नहर": {
+    "transliteration": "nahar",
+    "english_meaning": "Canal",
+    "hindi_synonym": "जलमार्ग",
+    "part_of_speech": "noun"
+  },
+  "नाक": {
+    "transliteration": "naak",
+    "english_meaning": "Nose",
+    "hindi_synonym": "नासिका",
+    "part_of_speech": "noun"
+  },
+  "नाच": {
+    "transliteration": "naach",
+    "english_meaning": "Dance",
+    "hindi_synonym": "नृत्य",
+    "part_of_speech": "noun"
+  },
+  "नाता": {
+    "transliteration": "nata",
+    "english_meaning": "Relationship, bond",
+    "hindi_synonym": "रिश्ता",
+    "part_of_speech": "noun"
+  },
+  "नाना": {
+    "transliteration": "nana",
+    "english_meaning": "Maternal grandfather",
+    "hindi_synonym": "माँ के पिता",
+    "part_of_speech": "noun"
+  },
+  "नानी": {
+    "transliteration": "naani",
+    "english_meaning": "Maternal grandmother",
+    "hindi_synonym": "माँ की माँ",
+    "part_of_speech": "noun"
+  },
+  "नाम": {
+    "transliteration": "naam",
+    "english_meaning": "Name",
+    "hindi_synonym": "पहचान",
+    "part_of_speech": "noun"
+  },
+  "नारद": {
+    "transliteration": "naarad",
+    "english_meaning": "Sage Narad",
+    "hindi_synonym": "मुनि",
+    "part_of_speech": "noun"
+  },
+  "नारा": {
+    "transliteration": "nara",
+    "english_meaning": "Slogan, cheer",
+    "hindi_synonym": "जयकारा",
+    "part_of_speech": "noun"
+  },
+  "नाला": {
+    "transliteration": "nala",
+    "english_meaning": "Stream, drain",
+    "hindi_synonym": "धारा",
+    "part_of_speech": "noun"
+  },
+  "नाव": {
+    "transliteration": "naav",
+    "english_meaning": "Boat",
+    "hindi_synonym": "नौका",
+    "part_of_speech": "noun"
+  },
+  "निशा": {
+    "transliteration": "nishaa",
+    "english_meaning": "Night",
+    "hindi_synonym": "रात",
+    "part_of_speech": "noun"
+  },
+  "नीम": {
+    "transliteration": "neem",
+    "english_meaning": "Neem tree",
+    "hindi_synonym": "निम्ब",
+    "part_of_speech": "noun"
+  },
+  "नीर": {
+    "transliteration": "neer",
+    "english_meaning": "Water",
+    "hindi_synonym": "जल",
+    "part_of_speech": "noun"
+  },
+  "नीली": {
+    "transliteration": "neeli",
+    "english_meaning": "Blue",
+    "hindi_synonym": "आसमानी",
+    "part_of_speech": "adj"
+  },
+  "नुकीला": {
+    "transliteration": "nukeelaa",
+    "english_meaning": "Sharp, pointy",
+    "hindi_synonym": "तेज़",
+    "part_of_speech": "adj"
+  },
+  "नेक": {
+    "transliteration": "nek",
+    "english_meaning": "Kind, noble",
+    "hindi_synonym": "भला",
+    "part_of_speech": "adj"
+  },
+  "नेता": {
+    "transliteration": "netaa",
+    "english_meaning": "Leader",
+    "hindi_synonym": "मार्गदर्शक",
+    "part_of_speech": "noun"
+  },
+  "नौका": {
+    "transliteration": "naukaa",
+    "english_meaning": "Boat",
+    "hindi_synonym": "नाव",
+    "part_of_speech": "noun"
+  },
+  "न्यारा": {
+    "transliteration": "nyaaraa",
+    "english_meaning": "Unique, lovely",
+    "hindi_synonym": "अनोखा",
+    "part_of_speech": "adj"
+  },
+  "पंख": {
+    "transliteration": "pankh",
+    "english_meaning": "Wing, feather",
+    "hindi_synonym": "पर",
+    "part_of_speech": "noun"
+  },
+  "पकड़ना": {
+    "transliteration": "pakadnaa",
+    "english_meaning": "To catch, hold",
+    "hindi_synonym": "थामना",
+    "part_of_speech": "verb"
+  },
+  "पक्षी": {
+    "transliteration": "pakshi",
+    "english_meaning": "Bird",
+    "hindi_synonym": "चिड़िया",
+    "part_of_speech": "noun"
+  },
+  "पग": {
+    "transliteration": "pag",
+    "english_meaning": "Footstep",
+    "hindi_synonym": "कदम",
+    "part_of_speech": "noun"
+  },
+  "पगला": {
+    "transliteration": "paglaa",
+    "english_meaning": "Silly, goofy",
+    "hindi_synonym": "अल्हड़",
+    "part_of_speech": "adj"
+  },
+  "पचना": {
+    "transliteration": "pachnaa",
+    "english_meaning": "To digest",
+    "hindi_synonym": "हज़म होना",
+    "part_of_speech": "verb"
+  },
+  "पट": {
+    "transliteration": "pat",
+    "english_meaning": "Door, curtain",
+    "hindi_synonym": "दरवाज़ा",
+    "part_of_speech": "noun"
+  },
+  "पढ़": {
+    "transliteration": "padh",
+    "english_meaning": "Read, study",
+    "hindi_synonym": "अध्ययन कर",
+    "part_of_speech": "verb"
+  },
+  "पढ़ना": {
+    "transliteration": "padhnaa",
+    "english_meaning": "To read, study",
+    "hindi_synonym": "अध्ययन करना",
+    "part_of_speech": "verb"
+  },
+  "पतंग": {
+    "transliteration": "patang",
+    "english_meaning": "Kite",
+    "hindi_synonym": "गुड्डी",
+    "part_of_speech": "noun"
+  },
+  "पतझड़": {
+    "transliteration": "patjhad",
+    "english_meaning": "Autumn, leaf-fall",
+    "hindi_synonym": "शरद",
+    "part_of_speech": "noun"
+  },
+  "पतन": {
+    "transliteration": "patan",
+    "english_meaning": "Fall, drop",
+    "hindi_synonym": "गिरावट",
+    "part_of_speech": "noun"
+  },
+  "पता": {
+    "transliteration": "pataa",
+    "english_meaning": "Address, or known",
+    "hindi_synonym": "ठिकाना",
+    "part_of_speech": "noun"
+  },
+  "पत्ता": {
+    "transliteration": "pattaa",
+    "english_meaning": "Leaf",
+    "hindi_synonym": "पर्ण",
+    "part_of_speech": "noun"
+  },
+  "पत्र": {
+    "transliteration": "patra",
+    "english_meaning": "Letter, leaf",
+    "hindi_synonym": "चिट्ठी",
+    "part_of_speech": "noun"
+  },
+  "पथ": {
+    "transliteration": "path",
+    "english_meaning": "Path, road",
+    "hindi_synonym": "रास्ता",
+    "part_of_speech": "noun"
+  },
+  "पनघट": {
+    "transliteration": "panghat",
+    "english_meaning": "Wellside water spot",
+    "hindi_synonym": "कुआँ घाट",
+    "part_of_speech": "noun"
+  },
+  "पन्ना": {
+    "transliteration": "pannaa",
+    "english_meaning": "Page, or emerald",
+    "hindi_synonym": "पृष्ठ",
+    "part_of_speech": "noun"
+  },
+  "पर": {
+    "transliteration": "par",
+    "english_meaning": "Wing, or on / but",
+    "hindi_synonym": "पंख",
+    "part_of_speech": "noun"
+  },
+  "परम": {
+    "transliteration": "param",
+    "english_meaning": "Supreme, greatest",
+    "hindi_synonym": "सर्वोत्तम",
+    "part_of_speech": "adj"
+  },
+  "परिवार": {
+    "transliteration": "parivaar",
+    "english_meaning": "Family",
+    "hindi_synonym": "कुटुंब",
+    "part_of_speech": "noun"
+  },
+  "पल": {
+    "transliteration": "pal",
+    "english_meaning": "Moment, second",
+    "hindi_synonym": "क्षण",
+    "part_of_speech": "noun"
+  },
+  "पलना": {
+    "transliteration": "palnaa",
+    "english_meaning": "Cradle, or grow up",
+    "hindi_synonym": "झूला",
+    "part_of_speech": "noun"
+  },
+  "पवन": {
+    "transliteration": "pavan",
+    "english_meaning": "Wind, breeze",
+    "hindi_synonym": "हवा",
+    "part_of_speech": "noun"
+  },
+  "पसंद": {
+    "transliteration": "pasand",
+    "english_meaning": "Favorite, liked",
+    "hindi_synonym": "प्रिय",
+    "part_of_speech": "noun"
+  },
+  "पहल": {
+    "transliteration": "pahal",
+    "english_meaning": "First step, initiative",
+    "hindi_synonym": "शुरुआत",
+    "part_of_speech": "noun"
+  },
+  "पहलवान": {
+    "transliteration": "pahalwaan",
+    "english_meaning": "Wrestler, strongman",
+    "hindi_synonym": "मल्ल",
+    "part_of_speech": "noun"
+  },
+  "पहाड़": {
+    "transliteration": "pahaad",
+    "english_meaning": "Mountain, hill",
+    "hindi_synonym": "पर्वत",
+    "part_of_speech": "noun"
+  },
+  "पहेली": {
+    "transliteration": "paheli",
+    "english_meaning": "Riddle, puzzle",
+    "hindi_synonym": "बुझौवल",
+    "part_of_speech": "noun"
+  },
+  "पाँव": {
+    "transliteration": "paanv",
+    "english_meaning": "Foot",
+    "hindi_synonym": "पैर",
+    "part_of_speech": "noun"
+  },
+  "पागल": {
+    "transliteration": "paagal",
+    "english_meaning": "Wild, goofy",
+    "hindi_synonym": "दीवाना",
+    "part_of_speech": "adj"
+  },
+  "पाठशाला": {
+    "transliteration": "paathshaalaa",
+    "english_meaning": "School",
+    "hindi_synonym": "विद्यालय",
+    "part_of_speech": "noun"
+  },
+  "पान": {
+    "transliteration": "paan",
+    "english_meaning": "Betel leaf",
+    "hindi_synonym": "पत्ता",
+    "part_of_speech": "noun"
+  },
+  "पाना": {
+    "transliteration": "pana",
+    "english_meaning": "To get, receive",
+    "hindi_synonym": "मिलना",
+    "part_of_speech": "verb"
+  },
+  "पानी": {
+    "transliteration": "paani",
+    "english_meaning": "Water",
+    "hindi_synonym": "जल",
+    "part_of_speech": "noun"
+  },
+  "पापड़": {
+    "transliteration": "paapad",
+    "english_meaning": "Crispy papad",
+    "hindi_synonym": "कुरकुरा",
+    "part_of_speech": "noun"
+  },
+  "पायल": {
+    "transliteration": "paayal",
+    "english_meaning": "Anklet bells",
+    "hindi_synonym": "घुंघरू",
+    "part_of_speech": "noun"
+  },
+  "पार": {
+    "transliteration": "paar",
+    "english_meaning": "Across, other side",
+    "hindi_synonym": "उस तरफ़",
+    "part_of_speech": "adverb"
+  },
+  "पालक": {
+    "transliteration": "paalak",
+    "english_meaning": "Spinach",
+    "hindi_synonym": "हरी भाजी",
+    "part_of_speech": "noun"
+  },
+  "पावन": {
+    "transliteration": "paavan",
+    "english_meaning": "Pure, sacred",
+    "hindi_synonym": "पवित्र",
+    "part_of_speech": "adj"
+  },
+  "पिता": {
+    "transliteration": "pitaa",
+    "english_meaning": "Father",
+    "hindi_synonym": "पापा",
+    "part_of_speech": "noun"
+  },
+  "पिन": {
+    "transliteration": "pin",
+    "english_meaning": "Pin",
+    "hindi_synonym": "सुई",
+    "part_of_speech": "noun"
+  },
+  "पीपल": {
+    "transliteration": "peepal",
+    "english_meaning": "Peepal tree",
+    "hindi_synonym": "पवित्र वृक्ष",
+    "part_of_speech": "noun"
+  },
+  "पीली": {
+    "transliteration": "peeli",
+    "english_meaning": "Yellow",
+    "hindi_synonym": "सुनहरी",
+    "part_of_speech": "adj"
+  },
+  "पुत्र": {
+    "transliteration": "putra",
+    "english_meaning": "Son",
+    "hindi_synonym": "बेटा",
+    "part_of_speech": "noun"
+  },
+  "पुल": {
+    "transliteration": "pul",
+    "english_meaning": "Bridge",
+    "hindi_synonym": "सेतु",
+    "part_of_speech": "noun"
+  },
+  "पुस्तक": {
+    "transliteration": "pustak",
+    "english_meaning": "Book",
+    "hindi_synonym": "किताब",
+    "part_of_speech": "noun"
+  },
+  "पेड़": {
+    "transliteration": "ped",
+    "english_meaning": "Tree",
+    "hindi_synonym": "वृक्ष",
+    "part_of_speech": "noun"
+  },
+  "पैर": {
+    "transliteration": "pair",
+    "english_meaning": "Foot, leg",
+    "hindi_synonym": "चरण",
+    "part_of_speech": "noun"
+  },
+  "पैसा": {
+    "transliteration": "paisaa",
+    "english_meaning": "Money, coin",
+    "hindi_synonym": "धन",
+    "part_of_speech": "noun"
+  },
+  "पौधा": {
+    "transliteration": "paudhaa",
+    "english_meaning": "Plant, sapling",
+    "hindi_synonym": "छोटा पेड़",
+    "part_of_speech": "noun"
+  },
+  "प्यार": {
+    "transliteration": "pyaar",
+    "english_meaning": "Love",
+    "hindi_synonym": "प्रेम",
+    "part_of_speech": "noun"
+  },
+  "प्रीत": {
+    "transliteration": "preet",
+    "english_meaning": "Love, affection",
+    "hindi_synonym": "प्रेम",
+    "part_of_speech": "noun"
+  },
+  "प्रेम": {
+    "transliteration": "prem",
+    "english_meaning": "Love, affection",
+    "hindi_synonym": "प्यार",
+    "part_of_speech": "noun"
+  },
+  "फल": {
+    "transliteration": "phal",
+    "english_meaning": "Fruit",
+    "hindi_synonym": "मेवा",
+    "part_of_speech": "noun"
+  },
+  "फली": {
+    "transliteration": "phali",
+    "english_meaning": "Bean pod",
+    "hindi_synonym": "मटर जैसी",
+    "part_of_speech": "noun"
+  },
+  "फसल": {
+    "transliteration": "phasal",
+    "english_meaning": "Crop, harvest",
+    "hindi_synonym": "उपज",
+    "part_of_speech": "noun"
+  },
+  "फिर": {
+    "transliteration": "phir",
+    "english_meaning": "Again, then",
+    "hindi_synonym": "दोबारा",
+    "part_of_speech": "adverb"
+  },
+  "फूल": {
+    "transliteration": "phool",
+    "english_meaning": "Flower",
+    "hindi_synonym": "पुष्प",
+    "part_of_speech": "noun"
+  },
+  "फूलदान": {
+    "transliteration": "phooldaan",
+    "english_meaning": "Flower vase",
+    "hindi_synonym": "गुलदस्ता पात्र",
+    "part_of_speech": "noun"
+  },
+  "बंदर": {
+    "transliteration": "bandar",
+    "english_meaning": "Monkey",
+    "hindi_synonym": "वानर",
+    "part_of_speech": "noun"
+  },
+  "बख": {
+    "transliteration": "bakh",
+    "english_meaning": "Share (archaic)",
+    "hindi_synonym": "बाँटना",
+    "part_of_speech": "verb"
+  },
+  "बगुला": {
+    "transliteration": "bagulaa",
+    "english_meaning": "Crane, heron",
+    "hindi_synonym": "पक्षी",
+    "part_of_speech": "noun"
+  },
+  "बचकर": {
+    "transliteration": "bachkar",
+    "english_meaning": "Carefully avoiding",
+    "hindi_synonym": "सँभलकर",
+    "part_of_speech": "adv"
+  },
+  "बचत": {
+    "transliteration": "bachat",
+    "english_meaning": "Savings",
+    "hindi_synonym": "संचय",
+    "part_of_speech": "noun"
+  },
+  "बचना": {
+    "transliteration": "bachnaa",
+    "english_meaning": "To stay safe",
+    "hindi_synonym": "रक्षित रहना",
+    "part_of_speech": "verb"
+  },
+  "बचपन": {
+    "transliteration": "bachpan",
+    "english_meaning": "Childhood",
+    "hindi_synonym": "बाल्यावस्था",
+    "part_of_speech": "noun"
+  },
+  "बच्चा": {
+    "transliteration": "bachchaa",
+    "english_meaning": "Child, kid",
+    "hindi_synonym": "बालक",
+    "part_of_speech": "noun"
+  },
+  "बटन": {
+    "transliteration": "batan",
+    "english_meaning": "Button",
+    "hindi_synonym": "घुंडी",
+    "part_of_speech": "noun"
+  },
+  "बड़ा": {
+    "transliteration": "badaa",
+    "english_meaning": "Big, older",
+    "hindi_synonym": "विशाल",
+    "part_of_speech": "adj"
+  },
+  "बढ़": {
+    "transliteration": "badh",
+    "english_meaning": "Grow, move forward",
+    "hindi_synonym": "आगे चल",
+    "part_of_speech": "verb"
+  },
+  "बढ़ना": {
+    "transliteration": "badhnaa",
+    "english_meaning": "To grow, advance",
+    "hindi_synonym": "आगे बढ़ना",
+    "part_of_speech": "verb"
+  },
+  "बढ़िया": {
+    "transliteration": "badhiyaa",
+    "english_meaning": "Great, awesome",
+    "hindi_synonym": "उत्तम",
+    "part_of_speech": "adj"
+  },
+  "बतख": {
+    "transliteration": "batakh",
+    "english_meaning": "Duck",
+    "hindi_synonym": "जलपक्षी",
+    "part_of_speech": "noun"
+  },
+  "बदक": {
+    "transliteration": "batak",
+    "english_meaning": "Duck (variant)",
+    "hindi_synonym": "बतख",
+    "part_of_speech": "noun"
+  },
+  "बदन": {
+    "transliteration": "badan",
+    "english_meaning": "Body",
+    "hindi_synonym": "शरीर",
+    "part_of_speech": "noun"
+  },
+  "बदला": {
+    "transliteration": "badlaa",
+    "english_meaning": "Changed, swap",
+    "hindi_synonym": "परिवर्तन",
+    "part_of_speech": "noun"
+  },
+  "बन": {
+    "transliteration": "ban",
+    "english_meaning": "Become, or forest",
+    "hindi_synonym": "तैयार होना",
+    "part_of_speech": "verb"
+  },
+  "बनकर": {
+    "transliteration": "bankar",
+    "english_meaning": "Having become",
+    "hindi_synonym": "होकर",
+    "part_of_speech": "adv"
+  },
+  "बनना": {
+    "transliteration": "bannaa",
+    "english_meaning": "To become, be made",
+    "hindi_synonym": "तैयार होना",
+    "part_of_speech": "verb"
+  },
+  "बरगद": {
+    "transliteration": "bargad",
+    "english_meaning": "Banyan tree",
+    "hindi_synonym": "वट वृक्ष",
+    "part_of_speech": "noun"
+  },
+  "बरसात": {
+    "transliteration": "barsaat",
+    "english_meaning": "Rainy season",
+    "hindi_synonym": "वर्षा",
+    "part_of_speech": "noun"
+  },
+  "बल": {
+    "transliteration": "bal",
+    "english_meaning": "Strength, power",
+    "hindi_synonym": "शक्ति",
+    "part_of_speech": "noun"
+  },
+  "बस": {
+    "transliteration": "bas",
+    "english_meaning": "Bus, or enough",
+    "hindi_synonym": "काफ़ी",
+    "part_of_speech": "noun"
+  },
+  "बस्ती": {
+    "transliteration": "basti",
+    "english_meaning": "Neighborhood, village",
+    "hindi_synonym": "मोहल्ला",
+    "part_of_speech": "noun"
+  },
+  "बहार": {
+    "transliteration": "bahaar",
+    "english_meaning": "Spring, bloom",
+    "hindi_synonym": "वसंत",
+    "part_of_speech": "noun"
+  },
+  "बाँसुरी": {
+    "transliteration": "baansuri",
+    "english_meaning": "Flute",
+    "hindi_synonym": "मुरली",
+    "part_of_speech": "noun"
+  },
+  "बाग": {
+    "transliteration": "baag",
+    "english_meaning": "Garden, orchard",
+    "hindi_synonym": "बगीचा",
+    "part_of_speech": "noun"
+  },
+  "बाजा": {
+    "transliteration": "baja",
+    "english_meaning": "Musical instrument",
+    "hindi_synonym": "वाद्य",
+    "part_of_speech": "noun"
+  },
+  "बाजार": {
+    "transliteration": "baazaar",
+    "english_meaning": "Market",
+    "hindi_synonym": "हाट",
+    "part_of_speech": "noun"
+  },
+  "बात": {
+    "transliteration": "baat",
+    "english_meaning": "Talk, matter",
+    "hindi_synonym": "वार्ता",
+    "part_of_speech": "noun"
+  },
+  "बादल": {
+    "transliteration": "baadal",
+    "english_meaning": "Cloud",
+    "hindi_synonym": "मेघ",
+    "part_of_speech": "noun"
+  },
+  "बाल": {
+    "transliteration": "baal",
+    "english_meaning": "Hair, or child",
+    "hindi_synonym": "केश",
+    "part_of_speech": "noun"
+  },
+  "बालक": {
+    "transliteration": "baalak",
+    "english_meaning": "Child, boy",
+    "hindi_synonym": "बच्चा",
+    "part_of_speech": "noun"
+  },
+  "बिजली": {
+    "transliteration": "bijli",
+    "english_meaning": "Lightning, electricity",
+    "hindi_synonym": "विद्युत",
+    "part_of_speech": "noun"
+  },
+  "बिल्ली": {
+    "transliteration": "billi",
+    "english_meaning": "Cat",
+    "hindi_synonym": "मार्जारी",
+    "part_of_speech": "noun"
+  },
+  "बीज": {
+    "transliteration": "beej",
+    "english_meaning": "Seed",
+    "hindi_synonym": "दाना",
+    "part_of_speech": "noun"
+  },
+  "बुधवार": {
+    "transliteration": "budhvaar",
+    "english_meaning": "Wednesday",
+    "hindi_synonym": "सप्ताह का दिन",
+    "part_of_speech": "noun"
+  },
+  "बुन": {
+    "transliteration": "bun",
+    "english_meaning": "Weave, knit",
+    "hindi_synonym": "गूँथ",
+    "part_of_speech": "verb"
+  },
+  "बेटा": {
+    "transliteration": "betaa",
+    "english_meaning": "Son",
+    "hindi_synonym": "पुत्र",
+    "part_of_speech": "noun"
+  },
+  "बेटी": {
+    "transliteration": "beti",
+    "english_meaning": "Daughter",
+    "hindi_synonym": "पुत्री",
+    "part_of_speech": "noun"
+  },
+  "बेर": {
+    "transliteration": "ber",
+    "english_meaning": "Jujube berry",
+    "hindi_synonym": "फल",
+    "part_of_speech": "noun"
+  },
+  "बेल": {
+    "transliteration": "bel",
+    "english_meaning": "Vine, creeper",
+    "hindi_synonym": "लता",
+    "part_of_speech": "noun"
+  },
+  "बैर": {
+    "transliteration": "bair",
+    "english_meaning": "Rivalry",
+    "hindi_synonym": "शत्रुता",
+    "part_of_speech": "noun"
+  },
+  "बैल": {
+    "transliteration": "bail",
+    "english_meaning": "Ox, bull",
+    "hindi_synonym": "वृषभ",
+    "part_of_speech": "noun"
+  },
+  "बोतल": {
+    "transliteration": "botal",
+    "english_meaning": "Bottle",
+    "hindi_synonym": "शीशी",
+    "part_of_speech": "noun"
+  },
+  "भगत": {
+    "transliteration": "bhagat",
+    "english_meaning": "Devotee",
+    "hindi_synonym": "भक्त",
+    "part_of_speech": "noun"
+  },
+  "भड़क": {
+    "transliteration": "bhadak",
+    "english_meaning": "Flare up",
+    "hindi_synonym": "उत्तेजित होना",
+    "part_of_speech": "verb"
+  },
+  "भय": {
+    "transliteration": "bhay",
+    "english_meaning": "Fear",
+    "hindi_synonym": "डर",
+    "part_of_speech": "noun"
+  },
+  "भर": {
+    "transliteration": "bhar",
+    "english_meaning": "Fill up, full",
+    "hindi_synonym": "पूरा",
+    "part_of_speech": "verb"
+  },
+  "भली": {
+    "transliteration": "bhali",
+    "english_meaning": "Good, kind",
+    "hindi_synonym": "अच्छी",
+    "part_of_speech": "adj"
+  },
+  "भवन": {
+    "transliteration": "bhavan",
+    "english_meaning": "Building, hall",
+    "hindi_synonym": "इमारत",
+    "part_of_speech": "noun"
+  },
+  "भारत": {
+    "transliteration": "bhaarat",
+    "english_meaning": "India",
+    "hindi_synonym": "हिंदुस्तान",
+    "part_of_speech": "noun"
+  },
+  "भारती": {
+    "transliteration": "bhaarti",
+    "english_meaning": "Indian, Goddess of learning",
+    "hindi_synonym": "सरस्वती",
+    "part_of_speech": "noun"
+  },
+  "भाला": {
+    "transliteration": "bhala",
+    "english_meaning": "Spear",
+    "hindi_synonym": "बरछा",
+    "part_of_speech": "noun"
+  },
+  "भाव": {
+    "transliteration": "bhaav",
+    "english_meaning": "Price, or feeling",
+    "hindi_synonym": "भावना",
+    "part_of_speech": "noun"
+  },
+  "भाषा": {
+    "transliteration": "bhaashaa",
+    "english_meaning": "Language",
+    "hindi_synonym": "बोली",
+    "part_of_speech": "noun"
+  },
+  "भ्रम": {
+    "transliteration": "bhram",
+    "english_meaning": "Confusion, doubt",
+    "hindi_synonym": "संदेह",
+    "part_of_speech": "noun"
+  },
+  "मंगल": {
+    "transliteration": "mangal",
+    "english_meaning": "Good fortune, Mars",
+    "hindi_synonym": "शुभ",
+    "part_of_speech": "noun"
+  },
+  "मकान": {
+    "transliteration": "makaan",
+    "english_meaning": "House, building",
+    "hindi_synonym": "घर",
+    "part_of_speech": "noun"
+  },
+  "मग": {
+    "transliteration": "mag",
+    "english_meaning": "Mug, or path",
+    "hindi_synonym": "राह",
+    "part_of_speech": "noun"
+  },
+  "मगन": {
+    "transliteration": "magan",
+    "english_meaning": "Joyfully absorbed",
+    "hindi_synonym": "खोया हुआ",
+    "part_of_speech": "adj"
+  },
+  "मगर": {
+    "transliteration": "magar",
+    "english_meaning": "Crocodile, or but",
+    "hindi_synonym": "किंतु",
+    "part_of_speech": "noun"
+  },
+  "मछल": {
+    "transliteration": "machhal",
+    "english_meaning": "Wiggle playfully",
+    "hindi_synonym": "उछलना",
+    "part_of_speech": "verb"
+  },
+  "मछली": {
+    "transliteration": "machhli",
+    "english_meaning": "Fish",
+    "hindi_synonym": "मीन",
+    "part_of_speech": "noun"
+  },
+  "मजा": {
+    "transliteration": "mazaa",
+    "english_meaning": "Fun, enjoyment",
+    "hindi_synonym": "आनंद",
+    "part_of_speech": "noun"
+  },
+  "मटर": {
+    "transliteration": "matar",
+    "english_meaning": "Green peas",
+    "hindi_synonym": "हरी फली",
+    "part_of_speech": "noun"
+  },
+  "मणि": {
+    "transliteration": "mani",
+    "english_meaning": "Precious jewel",
+    "hindi_synonym": "रत्न",
+    "part_of_speech": "noun"
+  },
+  "मत": {
+    "transliteration": "mat",
+    "english_meaning": "Do not, or opinion",
+    "hindi_synonym": "ना",
+    "part_of_speech": "adverb"
+  },
+  "मदन": {
+    "transliteration": "madan",
+    "english_meaning": "Joyful, spring",
+    "hindi_synonym": "आनंद",
+    "part_of_speech": "noun"
+  },
+  "मधुर": {
+    "transliteration": "madhur",
+    "english_meaning": "Sweet, pleasant",
+    "hindi_synonym": "मीठा",
+    "part_of_speech": "adj"
+  },
+  "मन": {
+    "transliteration": "man",
+    "english_meaning": "Mind, heart",
+    "hindi_synonym": "दिल",
+    "part_of_speech": "noun"
+  },
+  "मनोरम": {
+    "transliteration": "manoram",
+    "english_meaning": "Delightful, pretty",
+    "hindi_synonym": "सुंदर",
+    "part_of_speech": "adj"
+  },
+  "ममता": {
+    "transliteration": "mamtaa",
+    "english_meaning": "Motherly love",
+    "hindi_synonym": "स्नेह",
+    "part_of_speech": "noun"
+  },
+  "मल": {
+    "transliteration": "mal",
+    "english_meaning": "Dirt, or rub gently",
+    "hindi_synonym": "गंदगी",
+    "part_of_speech": "noun"
+  },
+  "मलना": {
+    "transliteration": "malnaa",
+    "english_meaning": "To rub gently",
+    "hindi_synonym": "घिसना",
+    "part_of_speech": "verb"
+  },
+  "मस्ती": {
+    "transliteration": "masti",
+    "english_meaning": "Fun, joyful play",
+    "hindi_synonym": "मौज",
+    "part_of_speech": "noun"
+  },
+  "महक": {
+    "transliteration": "mahak",
+    "english_meaning": "Fragrance, sweet smell",
+    "hindi_synonym": "खुशबू",
+    "part_of_speech": "noun"
+  },
+  "महकना": {
+    "transliteration": "mahaknaa",
+    "english_meaning": "To smell sweet",
+    "hindi_synonym": "सुगंध देना",
+    "part_of_speech": "verb"
+  },
+  "महल": {
+    "transliteration": "mahal",
+    "english_meaning": "Palace",
+    "hindi_synonym": "राजभवन",
+    "part_of_speech": "noun"
+  },
+  "माता": {
+    "transliteration": "mata",
+    "english_meaning": "Mother",
+    "hindi_synonym": "माँ",
+    "part_of_speech": "noun"
+  },
+  "मान": {
+    "transliteration": "maan",
+    "english_meaning": "Respect, honor",
+    "hindi_synonym": "सम्मान",
+    "part_of_speech": "noun"
+  },
+  "मानव": {
+    "transliteration": "maanav",
+    "english_meaning": "Human being",
+    "hindi_synonym": "इंसान",
+    "part_of_speech": "noun"
+  },
+  "माना": {
+    "transliteration": "mana",
+    "english_meaning": "Accepted, believed",
+    "hindi_synonym": "स्वीकार किया",
+    "part_of_speech": "verb"
+  },
+  "माफ": {
+    "transliteration": "maaf",
+    "english_meaning": "Forgiven, excuse",
+    "hindi_synonym": "क्षमा",
+    "part_of_speech": "adj"
+  },
+  "मामा": {
+    "transliteration": "maama",
+    "english_meaning": "Maternal uncle",
+    "hindi_synonym": "माँ के भाई",
+    "part_of_speech": "noun"
+  },
+  "मामी": {
+    "transliteration": "maami",
+    "english_meaning": "Maternal aunt",
+    "hindi_synonym": "मामा की पत्नी",
+    "part_of_speech": "noun"
+  },
+  "माया": {
+    "transliteration": "maayaa",
+    "english_meaning": "Magic, illusion",
+    "hindi_synonym": "जादू",
+    "part_of_speech": "noun"
+  },
+  "मार": {
+    "transliteration": "maar",
+    "english_meaning": "Hit, beat",
+    "hindi_synonym": "प्रहार",
+    "part_of_speech": "noun"
+  },
+  "माल": {
+    "transliteration": "maal",
+    "english_meaning": "Goods, treasure",
+    "hindi_synonym": "सामान",
+    "part_of_speech": "noun"
+  },
+  "माला": {
+    "transliteration": "mala",
+    "english_meaning": "Garland, necklace",
+    "hindi_synonym": "हार",
+    "part_of_speech": "noun"
+  },
+  "मिट्टी": {
+    "transliteration": "mitti",
+    "english_meaning": "Soil, clay",
+    "hindi_synonym": "मृदा",
+    "part_of_speech": "noun"
+  },
+  "मिठाई": {
+    "transliteration": "mithaai",
+    "english_meaning": "Sweet treat",
+    "hindi_synonym": "पकवान",
+    "part_of_speech": "noun"
+  },
+  "मित्र": {
+    "transliteration": "mitra",
+    "english_meaning": "Friend",
+    "hindi_synonym": "दोस्त",
+    "part_of_speech": "noun"
+  },
+  "मिल": {
+    "transliteration": "mil",
+    "english_meaning": "Meet, or found",
+    "hindi_synonym": "भेंट कर",
+    "part_of_speech": "verb"
+  },
+  "मीठी": {
+    "transliteration": "meethi",
+    "english_meaning": "Sweet",
+    "hindi_synonym": "मधुर",
+    "part_of_speech": "adj"
+  },
+  "मीत": {
+    "transliteration": "meet",
+    "english_meaning": "Dear friend",
+    "hindi_synonym": "सखा",
+    "part_of_speech": "noun"
+  },
+  "मीन": {
+    "transliteration": "meen",
+    "english_meaning": "Fish",
+    "hindi_synonym": "मछली",
+    "part_of_speech": "noun"
+  },
+  "मुकुट": {
+    "transliteration": "mukut",
+    "english_meaning": "Crown",
+    "hindi_synonym": "ताज",
+    "part_of_speech": "noun"
+  },
+  "मुख": {
+    "transliteration": "mukh",
+    "english_meaning": "Face, mouth",
+    "hindi_synonym": "चेहरा",
+    "part_of_speech": "noun"
+  },
+  "मुसकान": {
+    "transliteration": "muskaan",
+    "english_meaning": "Smile",
+    "hindi_synonym": "हँसी",
+    "part_of_speech": "noun"
+  },
+  "मूल": {
+    "transliteration": "mool",
+    "english_meaning": "Root, original",
+    "hindi_synonym": "जड़",
+    "part_of_speech": "noun"
+  },
+  "मूली": {
+    "transliteration": "mooli",
+    "english_meaning": "Radish",
+    "hindi_synonym": "सब्ज़ी",
+    "part_of_speech": "noun"
+  },
+  "मेज": {
+    "transliteration": "mez",
+    "english_meaning": "Table",
+    "hindi_synonym": "पटल",
+    "part_of_speech": "noun"
+  },
+  "मेल": {
+    "transliteration": "mel",
+    "english_meaning": "Harmony, match",
+    "hindi_synonym": "मिलन",
+    "part_of_speech": "noun"
+  },
+  "मेला": {
+    "transliteration": "melaa",
+    "english_meaning": "Fair, carnival",
+    "hindi_synonym": "उत्सव",
+    "part_of_speech": "noun"
+  },
+  "मेवा": {
+    "transliteration": "mewaa",
+    "english_meaning": "Dry fruits",
+    "hindi_synonym": "सूखा फल",
+    "part_of_speech": "noun"
+  },
+  "मेहनती": {
+    "transliteration": "mehnati",
+    "english_meaning": "Hardworking",
+    "hindi_synonym": "परिश्रमी",
+    "part_of_speech": "adj"
+  },
+  "मैदान": {
+    "transliteration": "maidaan",
+    "english_meaning": "Playground, field",
+    "hindi_synonym": "खुला क्षेत्र",
+    "part_of_speech": "noun"
+  },
+  "मैला": {
+    "transliteration": "mailaa",
+    "english_meaning": "Dirty",
+    "hindi_synonym": "गंदा",
+    "part_of_speech": "adj"
+  },
+  "मोटा": {
+    "transliteration": "motaa",
+    "english_meaning": "Thick, plump",
+    "hindi_synonym": "स्थूल",
+    "part_of_speech": "adj"
+  },
+  "मोती": {
+    "transliteration": "moti",
+    "english_meaning": "Pearl",
+    "hindi_synonym": "मुक्ता",
+    "part_of_speech": "noun"
+  },
+  "मोर": {
+    "transliteration": "mor",
+    "english_meaning": "Peacock",
+    "hindi_synonym": "मयूर",
+    "part_of_speech": "noun"
+  },
+  "मौसम": {
+    "transliteration": "mausam",
+    "english_meaning": "Weather, season",
+    "hindi_synonym": "ऋतु",
+    "part_of_speech": "noun"
+  },
+  "यहाँ": {
+    "transliteration": "yahaan",
+    "english_meaning": "Here",
+    "hindi_synonym": "इस जगह",
+    "part_of_speech": "adverb"
+  },
+  "यातायात": {
+    "transliteration": "yaataayaat",
+    "english_meaning": "Traffic, transport",
+    "hindi_synonym": "आवागमन",
+    "part_of_speech": "noun"
+  },
+  "रंग": {
+    "transliteration": "rang",
+    "english_meaning": "Color",
+    "hindi_synonym": "वर्ण",
+    "part_of_speech": "noun"
+  },
+  "रक्षा": {
+    "transliteration": "rakshaa",
+    "english_meaning": "Protection",
+    "hindi_synonym": "सुरक्षा",
+    "part_of_speech": "noun"
+  },
+  "रख": {
+    "transliteration": "rakh",
+    "english_meaning": "Keep, put down",
+    "hindi_synonym": "धर",
+    "part_of_speech": "verb"
+  },
+  "रचना": {
+    "transliteration": "rachnaa",
+    "english_meaning": "Creation, craft",
+    "hindi_synonym": "कृति",
+    "part_of_speech": "noun"
+  },
+  "रण": {
+    "transliteration": "ran",
+    "english_meaning": "Battle, field",
+    "hindi_synonym": "युद्ध",
+    "part_of_speech": "noun"
+  },
+  "रथ": {
+    "transliteration": "rath",
+    "english_meaning": "Chariot",
+    "hindi_synonym": "गाड़ी",
+    "part_of_speech": "noun"
+  },
+  "रब": {
+    "transliteration": "rab",
+    "english_meaning": "God",
+    "hindi_synonym": "ईश्वर",
+    "part_of_speech": "noun"
+  },
+  "रबड़": {
+    "transliteration": "rabad",
+    "english_meaning": "Rubber, eraser",
+    "hindi_synonym": "मिटाने वाला",
+    "part_of_speech": "noun"
+  },
+  "रम": {
+    "transliteration": "ram",
+    "english_meaning": "Enjoy deeply",
+    "hindi_synonym": "लीन होना",
+    "part_of_speech": "verb"
+  },
+  "रमन": {
+    "transliteration": "raman",
+    "english_meaning": "Joy, wandering happily",
+    "hindi_synonym": "आनंद",
+    "part_of_speech": "noun"
+  },
+  "रमा": {
+    "transliteration": "ramaa",
+    "english_meaning": "Beauty, Goddess Lakshmi",
+    "hindi_synonym": "लक्ष्मी",
+    "part_of_speech": "noun"
+  },
+  "रव": {
+    "transliteration": "rav",
+    "english_meaning": "Sound, roar",
+    "hindi_synonym": "आवाज़",
+    "part_of_speech": "noun"
+  },
+  "रवि": {
+    "transliteration": "ravi",
+    "english_meaning": "Sun",
+    "hindi_synonym": "सूरज",
+    "part_of_speech": "noun"
+  },
+  "रविवार": {
+    "transliteration": "ravivaar",
+    "english_meaning": "Sunday",
+    "hindi_synonym": "इतवार",
+    "part_of_speech": "noun"
+  },
+  "रस": {
+    "transliteration": "ras",
+    "english_meaning": "Juice, joy",
+    "hindi_synonym": "जूस",
+    "part_of_speech": "noun"
+  },
+  "रसीला": {
+    "transliteration": "raseelaa",
+    "english_meaning": "Juicy",
+    "hindi_synonym": "रसभरा",
+    "part_of_speech": "adj"
+  },
+  "रस्सी": {
+    "transliteration": "rassi",
+    "english_meaning": "Rope",
+    "hindi_synonym": "डोरी",
+    "part_of_speech": "noun"
+  },
+  "रहकर": {
+    "transliteration": "rahkar",
+    "english_meaning": "By staying",
+    "hindi_synonym": "टिककर",
+    "part_of_speech": "adv"
+  },
+  "रहना": {
+    "transliteration": "rahnaa",
+    "english_meaning": "To live, stay",
+    "hindi_synonym": "बसना",
+    "part_of_speech": "verb"
+  },
+  "राजधानी": {
+    "transliteration": "raajdhaani",
+    "english_meaning": "Capital city",
+    "hindi_synonym": "मुख्य नगर",
+    "part_of_speech": "noun"
+  },
+  "राजा": {
+    "transliteration": "raja",
+    "english_meaning": "King",
+    "hindi_synonym": "नृप",
+    "part_of_speech": "noun"
+  },
+  "रात": {
+    "transliteration": "raat",
+    "english_meaning": "Night",
+    "hindi_synonym": "रात्रि",
+    "part_of_speech": "noun"
+  },
+  "रात्रि": {
+    "transliteration": "raatri",
+    "english_meaning": "Night",
+    "hindi_synonym": "रात",
+    "part_of_speech": "noun"
+  },
+  "रानी": {
+    "transliteration": "raani",
+    "english_meaning": "Queen",
+    "hindi_synonym": "महारानी",
+    "part_of_speech": "noun"
+  },
+  "राम": {
+    "transliteration": "raam",
+    "english_meaning": "Lord Ram, peaceful",
+    "hindi_synonym": "ईश्वर",
+    "part_of_speech": "noun"
+  },
+  "राय": {
+    "transliteration": "rai",
+    "english_meaning": "Opinion, advice",
+    "hindi_synonym": "सलाह",
+    "part_of_speech": "noun"
+  },
+  "रावण": {
+    "transliteration": "raavan",
+    "english_meaning": "King of Lanka",
+    "hindi_synonym": "दशानन",
+    "part_of_speech": "noun"
+  },
+  "रास्ता": {
+    "transliteration": "raastaa",
+    "english_meaning": "Road, way",
+    "hindi_synonym": "मार्ग",
+    "part_of_speech": "noun"
+  },
+  "राहत": {
+    "transliteration": "raahat",
+    "english_meaning": "Relief, comfort",
+    "hindi_synonym": "आराम",
+    "part_of_speech": "noun"
+  },
+  "रूप": {
+    "transliteration": "roop",
+    "english_meaning": "Form, beauty",
+    "hindi_synonym": "आकार",
+    "part_of_speech": "noun"
+  },
+  "रेत": {
+    "transliteration": "ret",
+    "english_meaning": "Sand",
+    "hindi_synonym": "बालू",
+    "part_of_speech": "noun"
+  },
+  "रेल": {
+    "transliteration": "rel",
+    "english_meaning": "Train",
+    "hindi_synonym": "रेलगाड़ी",
+    "part_of_speech": "noun"
+  },
+  "रोटी": {
+    "transliteration": "roti",
+    "english_meaning": "Flatbread",
+    "hindi_synonym": "चपाती",
+    "part_of_speech": "noun"
+  },
+  "रोना": {
+    "transliteration": "ronaa",
+    "english_meaning": "To cry",
+    "hindi_synonym": "रोदन",
+    "part_of_speech": "verb"
+  },
+  "लकीर": {
+    "transliteration": "lakeer",
+    "english_meaning": "Line, stripe",
+    "hindi_synonym": "रेखा",
+    "part_of_speech": "noun"
+  },
+  "लगन": {
+    "transliteration": "lagan",
+    "english_meaning": "Dedication, focus",
+    "hindi_synonym": "धुन",
+    "part_of_speech": "noun"
+  },
+  "लड़का": {
+    "transliteration": "ladkaa",
+    "english_meaning": "Boy",
+    "hindi_synonym": "बालक",
+    "part_of_speech": "noun"
+  },
+  "लड़की": {
+    "transliteration": "ladki",
+    "english_meaning": "Girl",
+    "hindi_synonym": "बालिका",
+    "part_of_speech": "noun"
+  },
+  "लता": {
+    "transliteration": "lataa",
+    "english_meaning": "Vine, creeper",
+    "hindi_synonym": "बेल",
+    "part_of_speech": "noun"
+  },
+  "लपट": {
+    "transliteration": "lapat",
+    "english_meaning": "Flame",
+    "hindi_synonym": "ज्वाला",
+    "part_of_speech": "noun"
+  },
+  "लय": {
+    "transliteration": "lay",
+    "english_meaning": "Rhythm, tune",
+    "hindi_synonym": "ताल",
+    "part_of_speech": "noun"
+  },
+  "लव": {
+    "transliteration": "lav",
+    "english_meaning": "Tiny drop, or son of Ram",
+    "hindi_synonym": "बूँद",
+    "part_of_speech": "noun"
+  },
+  "लस्सी": {
+    "transliteration": "lassi",
+    "english_meaning": "Sweet yogurt drink",
+    "hindi_synonym": "मट्ठा",
+    "part_of_speech": "noun"
+  },
+  "लहर": {
+    "transliteration": "lahar",
+    "english_meaning": "Wave",
+    "hindi_synonym": "तरंग",
+    "part_of_speech": "noun"
+  },
+  "लाल": {
+    "transliteration": "laal",
+    "english_meaning": "Red, or dear child",
+    "hindi_synonym": "रक्तवर्ण",
+    "part_of_speech": "adj"
+  },
+  "लेक": {
+    "transliteration": "lek",
+    "english_meaning": "Lake (loanword)",
+    "hindi_synonym": "झील",
+    "part_of_speech": "noun"
+  },
+  "वतन": {
+    "transliteration": "vatan",
+    "english_meaning": "Homeland, country",
+    "hindi_synonym": "देश",
+    "part_of_speech": "noun"
+  },
+  "वन": {
+    "transliteration": "van",
+    "english_meaning": "Forest",
+    "hindi_synonym": "जंगल",
+    "part_of_speech": "noun"
+  },
+  "वर": {
+    "transliteration": "var",
+    "english_meaning": "Blessing, boon",
+    "hindi_synonym": "आशीर्वाद",
+    "part_of_speech": "noun"
+  },
+  "वसंत": {
+    "transliteration": "vasant",
+    "english_meaning": "Spring season",
+    "hindi_synonym": "बहार",
+    "part_of_speech": "noun"
+  },
+  "वहाँ": {
+    "transliteration": "wahaan",
+    "english_meaning": "There",
+    "hindi_synonym": "उस जगह",
+    "part_of_speech": "adverb"
+  },
+  "वहीं": {
+    "transliteration": "wahin",
+    "english_meaning": "Right there",
+    "hindi_synonym": "उसी स्थान पर",
+    "part_of_speech": "adverb"
+  },
+  "वाला": {
+    "transliteration": "wala",
+    "english_meaning": "One who has / sells",
+    "hindi_synonym": "रखने वाला",
+    "part_of_speech": "suffix"
+  },
+  "विज्ञान": {
+    "transliteration": "vigyaan",
+    "english_meaning": "Science",
+    "hindi_synonym": "खोज",
+    "part_of_speech": "noun"
+  },
+  "विमान": {
+    "transliteration": "vimaan",
+    "english_meaning": "Airplane",
+    "hindi_synonym": "हवाई जहाज़",
+    "part_of_speech": "noun"
+  },
+  "वीर": {
+    "transliteration": "veer",
+    "english_meaning": "Brave hero",
+    "hindi_synonym": "बहादुर",
+    "part_of_speech": "adj"
+  },
+  "वृक्ष": {
+    "transliteration": "vriksha",
+    "english_meaning": "Tree",
+    "hindi_synonym": "पेड़",
+    "part_of_speech": "noun"
+  },
+  "शंख": {
+    "transliteration": "shankh",
+    "english_meaning": "Conch shell",
+    "hindi_synonym": "सीप",
+    "part_of_speech": "noun"
+  },
+  "शनिवार": {
+    "transliteration": "shanivaar",
+    "english_meaning": "Saturday",
+    "hindi_synonym": "सप्ताह का दिन",
+    "part_of_speech": "noun"
+  },
+  "शयन": {
+    "transliteration": "shayan",
+    "english_meaning": "Sleep, rest",
+    "hindi_synonym": "नींद",
+    "part_of_speech": "noun"
+  },
+  "शरद": {
+    "transliteration": "sharad",
+    "english_meaning": "Autumn season",
+    "hindi_synonym": "पतझड़",
+    "part_of_speech": "noun"
+  },
+  "शरबत": {
+    "transliteration": "sharbat",
+    "english_meaning": "Sweet cool drink",
+    "hindi_synonym": "शीतल पेय",
+    "part_of_speech": "noun"
+  },
+  "शरीर": {
+    "transliteration": "shareer",
+    "english_meaning": "Body",
+    "hindi_synonym": "तन",
+    "part_of_speech": "noun"
+  },
+  "शहर": {
+    "transliteration": "shahar",
+    "english_meaning": "City",
+    "hindi_synonym": "नगर",
+    "part_of_speech": "noun"
+  },
+  "शान": {
+    "transliteration": "shaan",
+    "english_meaning": "Pride, glory",
+    "hindi_synonym": "गौरव",
+    "part_of_speech": "noun"
+  },
+  "शाम": {
+    "transliteration": "shaam",
+    "english_meaning": "Evening",
+    "hindi_synonym": "संध्या",
+    "part_of_speech": "noun"
+  },
+  "शायर": {
+    "transliteration": "shaayar",
+    "english_meaning": "Poet",
+    "hindi_synonym": "कवि",
+    "part_of_speech": "noun"
+  },
+  "शीतल": {
+    "transliteration": "sheetal",
+    "english_meaning": "Cool, soothing",
+    "hindi_synonym": "ठंडा",
+    "part_of_speech": "adj"
+  },
+  "शुभ": {
+    "transliteration": "shubh",
+    "english_meaning": "Lucky, auspicious",
+    "hindi_synonym": "मंगल",
+    "part_of_speech": "adj"
+  },
+  "शेर": {
+    "transliteration": "sher",
+    "english_meaning": "Lion",
+    "hindi_synonym": "सिंह",
+    "part_of_speech": "noun"
+  },
+  "शोर": {
+    "transliteration": "shor",
+    "english_meaning": "Noise, clamor",
+    "hindi_synonym": "कोलाहल",
+    "part_of_speech": "noun"
+  },
+  "संग": {
+    "transliteration": "sang",
+    "english_meaning": "Together, with",
+    "hindi_synonym": "साथ",
+    "part_of_speech": "adverb"
+  },
+  "संदेश": {
+    "transliteration": "sandesh",
+    "english_meaning": "Message",
+    "hindi_synonym": "ख़बर",
+    "part_of_speech": "noun"
+  },
+  "संसार": {
+    "transliteration": "sansaar",
+    "english_meaning": "World",
+    "hindi_synonym": "जगत",
+    "part_of_speech": "noun"
+  },
+  "सख": {
+    "transliteration": "sakh",
+    "english_meaning": "Friend (short form)",
+    "hindi_synonym": "सखा",
+    "part_of_speech": "noun"
+  },
+  "सखा": {
+    "transliteration": "sakhaa",
+    "english_meaning": "Close friend",
+    "hindi_synonym": "मित्र",
+    "part_of_speech": "noun"
+  },
+  "सखी": {
+    "transliteration": "sakhi",
+    "english_meaning": "Girl friend",
+    "hindi_synonym": "सहेली",
+    "part_of_speech": "noun"
+  },
+  "सगर": {
+    "transliteration": "sagar",
+    "english_meaning": "Ocean (poetic)",
+    "hindi_synonym": "समुद्र",
+    "part_of_speech": "noun"
+  },
+  "सच": {
+    "transliteration": "sach",
+    "english_meaning": "Truth",
+    "hindi_synonym": "सत्य",
+    "part_of_speech": "noun"
+  },
+  "सच्चा": {
+    "transliteration": "sachchaa",
+    "english_meaning": "True, honest",
+    "hindi_synonym": "सत्यवादी",
+    "part_of_speech": "adj"
+  },
+  "सजा": {
+    "transliteration": "sajaa",
+    "english_meaning": "Decorate, or penalty",
+    "hindi_synonym": "शृंगार",
+    "part_of_speech": "noun"
+  },
+  "सड़क": {
+    "transliteration": "sadak",
+    "english_meaning": "Road, street",
+    "hindi_synonym": "रास्ता",
+    "part_of_speech": "noun"
+  },
+  "सत": {
+    "transliteration": "sat",
+    "english_meaning": "Essence, truth",
+    "hindi_synonym": "सच्चाई",
+    "part_of_speech": "noun"
+  },
+  "सदन": {
+    "transliteration": "sadan",
+    "english_meaning": "House, hall",
+    "hindi_synonym": "घर",
+    "part_of_speech": "noun"
+  },
+  "सदा": {
+    "transliteration": "sadaa",
+    "english_meaning": "Always, forever",
+    "hindi_synonym": "हमेशा",
+    "part_of_speech": "adverb"
+  },
+  "सदी": {
+    "transliteration": "sadi",
+    "english_meaning": "Century (100 years)",
+    "hindi_synonym": "शताब्दी",
+    "part_of_speech": "noun"
+  },
+  "सपत": {
+    "transliteration": "sapat",
+    "english_meaning": "Smooth, flat",
+    "hindi_synonym": "समतल",
+    "part_of_speech": "adj"
+  },
+  "सपना": {
+    "transliteration": "sapna",
+    "english_meaning": "Dream",
+    "hindi_synonym": "ख्वाब",
+    "part_of_speech": "noun"
+  },
+  "सपेरा": {
+    "transliteration": "saperaa",
+    "english_meaning": "Snake charmer",
+    "hindi_synonym": "बाँसुरी वादक",
+    "part_of_speech": "noun"
+  },
+  "सफल": {
+    "transliteration": "saphal",
+    "english_meaning": "Successful",
+    "hindi_synonym": "कामयाब",
+    "part_of_speech": "adj"
+  },
+  "सफलता": {
+    "transliteration": "saphaltaa",
+    "english_meaning": "Success",
+    "hindi_synonym": "कामयाबी",
+    "part_of_speech": "noun"
+  },
+  "सब": {
+    "transliteration": "sab",
+    "english_meaning": "All, everyone",
+    "hindi_synonym": "सारे",
+    "part_of_speech": "pronoun"
+  },
+  "सब्जी": {
+    "transliteration": "sabzi",
+    "english_meaning": "Vegetable",
+    "hindi_synonym": "तरकारी",
+    "part_of_speech": "noun"
+  },
+  "समता": {
+    "transliteration": "samtaa",
+    "english_meaning": "Equality, fairness",
+    "hindi_synonym": "बराबरी",
+    "part_of_speech": "noun"
+  },
+  "समय": {
+    "transliteration": "samay",
+    "english_meaning": "Time",
+    "hindi_synonym": "वक़्त",
+    "part_of_speech": "noun"
+  },
+  "समर": {
+    "transliteration": "samar",
+    "english_meaning": "Summer or battle",
+    "hindi_synonym": "युद्ध",
+    "part_of_speech": "noun"
+  },
+  "समाचार": {
+    "transliteration": "samaachaar",
+    "english_meaning": "News",
+    "hindi_synonym": "ख़बर",
+    "part_of_speech": "noun"
+  },
+  "समीर": {
+    "transliteration": "sameer",
+    "english_meaning": "Gentle breeze",
+    "hindi_synonym": "पवन",
+    "part_of_speech": "noun"
+  },
+  "सर": {
+    "transliteration": "sar",
+    "english_meaning": "Head, or pond",
+    "hindi_synonym": "सिर",
+    "part_of_speech": "noun"
+  },
+  "सरपट": {
+    "transliteration": "sarpat",
+    "english_meaning": "At full speed",
+    "hindi_synonym": "तेज़ी से",
+    "part_of_speech": "adverb"
+  },
+  "सरल": {
+    "transliteration": "saral",
+    "english_meaning": "Simple, easy",
+    "hindi_synonym": "आसान",
+    "part_of_speech": "adj"
+  },
+  "सरलता": {
+    "transliteration": "saraltaa",
+    "english_meaning": "Simplicity",
+    "hindi_synonym": "आसानी",
+    "part_of_speech": "noun"
+  },
+  "सरिता": {
+    "transliteration": "saritaa",
+    "english_meaning": "River, stream",
+    "hindi_synonym": "नदी",
+    "part_of_speech": "noun"
+  },
+  "सर्दी": {
+    "transliteration": "sardi",
+    "english_meaning": "Winter, cold",
+    "hindi_synonym": "जाड़ा",
+    "part_of_speech": "noun"
+  },
+  "सलगम": {
+    "transliteration": "salgam",
+    "english_meaning": "Turnip",
+    "hindi_synonym": "शलजम",
+    "part_of_speech": "noun"
+  },
+  "सलाम": {
+    "transliteration": "salaam",
+    "english_meaning": "Greeting, salute",
+    "hindi_synonym": "नमस्ते",
+    "part_of_speech": "noun"
+  },
+  "सवाल": {
+    "transliteration": "sawaal",
+    "english_meaning": "Question",
+    "hindi_synonym": "प्रश्न",
+    "part_of_speech": "noun"
+  },
+  "सवेरा": {
+    "transliteration": "saveraa",
+    "english_meaning": "Morning, dawn",
+    "hindi_synonym": "सुबह",
+    "part_of_speech": "noun"
+  },
+  "सहर": {
+    "transliteration": "sahar",
+    "english_meaning": "Dawn, early morning",
+    "hindi_synonym": "सुबह",
+    "part_of_speech": "noun"
+  },
+  "सही": {
+    "transliteration": "sahi",
+    "english_meaning": "Correct, right",
+    "hindi_synonym": "ठीक",
+    "part_of_speech": "adj"
+  },
+  "सहेली": {
+    "transliteration": "saheli",
+    "english_meaning": "Friend (girl)",
+    "hindi_synonym": "मित्र",
+    "part_of_speech": "noun"
+  },
+  "साँप": {
+    "transliteration": "saanp",
+    "english_meaning": "Snake",
+    "hindi_synonym": "सर्प",
+    "part_of_speech": "noun"
+  },
+  "साग": {
+    "transliteration": "saag",
+    "english_meaning": "Leafy greens",
+    "hindi_synonym": "सब्ज़ी",
+    "part_of_speech": "noun"
+  },
+  "सागर": {
+    "transliteration": "saagar",
+    "english_meaning": "Ocean, sea",
+    "hindi_synonym": "समुद्र",
+    "part_of_speech": "noun"
+  },
+  "सात": {
+    "transliteration": "saat",
+    "english_meaning": "Seven (7)",
+    "hindi_synonym": "७",
+    "part_of_speech": "number"
+  },
+  "साथ": {
+    "transliteration": "saath",
+    "english_meaning": "Together, with",
+    "hindi_synonym": "संग",
+    "part_of_speech": "adverb"
+  },
+  "साथी": {
+    "transliteration": "saathi",
+    "english_meaning": "Partner, friend",
+    "hindi_synonym": "मित्र",
+    "part_of_speech": "noun"
+  },
+  "साफ": {
+    "transliteration": "saaf",
+    "english_meaning": "Clean, clear",
+    "hindi_synonym": "स्वच्छ",
+    "part_of_speech": "adj"
+  },
+  "साबुन": {
+    "transliteration": "saabun",
+    "english_meaning": "Soap",
+    "hindi_synonym": "झाग बनाने वाला",
+    "part_of_speech": "noun"
+  },
+  "सामान": {
+    "transliteration": "saamaan",
+    "english_meaning": "Luggage, things",
+    "hindi_synonym": "वस्तुएँ",
+    "part_of_speech": "noun"
+  },
+  "सारा": {
+    "transliteration": "sara",
+    "english_meaning": "All, whole",
+    "hindi_synonym": "पूरा",
+    "part_of_speech": "adj"
+  },
+  "साल": {
+    "transliteration": "saal",
+    "english_meaning": "Year",
+    "hindi_synonym": "वर्ष",
+    "part_of_speech": "noun"
+  },
+  "सावन": {
+    "transliteration": "saavan",
+    "english_meaning": "Monsoon month",
+    "hindi_synonym": "बरसात",
+    "part_of_speech": "noun"
+  },
+  "सितार": {
+    "transliteration": "sitaar",
+    "english_meaning": "Sitar instrument",
+    "hindi_synonym": "वाद्य यंत्र",
+    "part_of_speech": "noun"
+  },
+  "सिर": {
+    "transliteration": "sir",
+    "english_meaning": "Head",
+    "hindi_synonym": "मस्तक",
+    "part_of_speech": "noun"
+  },
+  "सीटी": {
+    "transliteration": "seeti",
+    "english_meaning": "Whistle",
+    "hindi_synonym": "बाँसुरी सी ध्वनि",
+    "part_of_speech": "noun"
+  },
+  "सीप": {
+    "transliteration": "seep",
+    "english_meaning": "Seashell",
+    "hindi_synonym": "शंख",
+    "part_of_speech": "noun"
+  },
+  "सुंदर": {
+    "transliteration": "sundar",
+    "english_meaning": "Beautiful",
+    "hindi_synonym": "खूबसूरत",
+    "part_of_speech": "adj"
+  },
+  "सुख": {
+    "transliteration": "sukh",
+    "english_meaning": "Happiness, comfort",
+    "hindi_synonym": "आनंद",
+    "part_of_speech": "noun"
+  },
+  "सुखी": {
+    "transliteration": "sukhi",
+    "english_meaning": "Happy, content",
+    "hindi_synonym": "प्रसन्न",
+    "part_of_speech": "adj"
+  },
+  "सुन": {
+    "transliteration": "sun",
+    "english_meaning": "Listen, hear",
+    "hindi_synonym": "श्रवण कर",
+    "part_of_speech": "verb"
+  },
+  "सुबह": {
+    "transliteration": "subah",
+    "english_meaning": "Morning",
+    "hindi_synonym": "सवेरा",
+    "part_of_speech": "noun"
+  },
+  "सुमन": {
+    "transliteration": "suman",
+    "english_meaning": "Flower, kind heart",
+    "hindi_synonym": "फूल",
+    "part_of_speech": "noun"
+  },
+  "सुरीला": {
+    "transliteration": "sureelaa",
+    "english_meaning": "Melodious",
+    "hindi_synonym": "मधुर",
+    "part_of_speech": "adj"
+  },
+  "सूई": {
+    "transliteration": "sooee",
+    "english_meaning": "Needle",
+    "hindi_synonym": "सुई",
+    "part_of_speech": "noun"
+  },
+  "सूरज": {
+    "transliteration": "sooraj",
+    "english_meaning": "Sun",
+    "hindi_synonym": "सूर्य",
+    "part_of_speech": "noun"
+  },
+  "सूर्य": {
+    "transliteration": "soorya",
+    "english_meaning": "Sun",
+    "hindi_synonym": "सूरज",
+    "part_of_speech": "noun"
+  },
+  "सेब": {
+    "transliteration": "seb",
+    "english_meaning": "Apple",
+    "hindi_synonym": "फल",
+    "part_of_speech": "noun"
+  },
+  "सेवा": {
+    "transliteration": "sewaa",
+    "english_meaning": "Service, helping",
+    "hindi_synonym": "सहायता",
+    "part_of_speech": "noun"
+  },
+  "सैर": {
+    "transliteration": "sair",
+    "english_meaning": "Walk, stroll",
+    "hindi_synonym": "भ्रमण",
+    "part_of_speech": "noun"
+  },
+  "सोन": {
+    "transliteration": "son",
+    "english_meaning": "Gold (river name)",
+    "hindi_synonym": "सोना",
+    "part_of_speech": "noun"
+  },
+  "सोना": {
+    "transliteration": "sonaa",
+    "english_meaning": "Gold, or to sleep",
+    "hindi_synonym": "स्वर्ण",
+    "part_of_speech": "noun"
+  },
+  "सोमवार": {
+    "transliteration": "somvaar",
+    "english_meaning": "Monday",
+    "hindi_synonym": "सप्ताह का दिन",
+    "part_of_speech": "noun"
+  },
+  "सौरभ": {
+    "transliteration": "saurabh",
+    "english_meaning": "Sweet fragrance",
+    "hindi_synonym": "सुगंध",
+    "part_of_speech": "noun"
+  },
+  "स्वच्छ": {
+    "transliteration": "svachchha",
+    "english_meaning": "Clean, pure",
+    "hindi_synonym": "साफ़",
+    "part_of_speech": "adj"
+  },
+  "स्वागत": {
+    "transliteration": "svaagat",
+    "english_meaning": "Welcome",
+    "hindi_synonym": "अभिनंदन",
+    "part_of_speech": "noun"
+  },
+  "स्वाद": {
+    "transliteration": "svaad",
+    "english_meaning": "Taste, flavor",
+    "hindi_synonym": "जायका",
+    "part_of_speech": "noun"
+  },
+  "हंस": {
+    "transliteration": "hans",
+    "english_meaning": "Swan",
+    "hindi_synonym": "मराल",
+    "part_of_speech": "noun"
+  },
+  "हठ": {
+    "transliteration": "hath",
+    "english_meaning": "Stubbornness",
+    "hindi_synonym": "ज़िद",
+    "part_of_speech": "noun"
+  },
+  "हम": {
+    "transliteration": "ham",
+    "english_meaning": "We, us",
+    "hindi_synonym": "सब",
+    "part_of_speech": "pronoun"
+  },
+  "हरदम": {
+    "transliteration": "hardam",
+    "english_meaning": "Always, every moment",
+    "hindi_synonym": "सदा",
+    "part_of_speech": "adverb"
+  },
+  "हल": {
+    "transliteration": "hal",
+    "english_meaning": "Plough or solution",
+    "hindi_synonym": "समाधान",
+    "part_of_speech": "noun"
+  },
+  "हवन": {
+    "transliteration": "havan",
+    "english_meaning": "Sacred fire ritual",
+    "hindi_synonym": "यज्ञ",
+    "part_of_speech": "noun"
+  },
+  "हवा": {
+    "transliteration": "hawaa",
+    "english_meaning": "Air, wind",
+    "hindi_synonym": "पवन",
+    "part_of_speech": "noun"
+  },
+  "हाथ": {
+    "transliteration": "haath",
+    "english_meaning": "Hand",
+    "hindi_synonym": "कर",
+    "part_of_speech": "noun"
+  },
+  "हाथी": {
+    "transliteration": "haathi",
+    "english_meaning": "Elephant",
+    "hindi_synonym": "गज",
+    "part_of_speech": "noun"
+  },
+  "हार": {
+    "transliteration": "haar",
+    "english_meaning": "Garland, or defeat",
+    "hindi_synonym": "माला",
+    "part_of_speech": "noun"
+  },
+  "हारा": {
+    "transliteration": "hara",
+    "english_meaning": "Lost, defeated",
+    "hindi_synonym": "पराजित",
+    "part_of_speech": "verb"
+  },
+  "हाल": {
+    "transliteration": "haal",
+    "english_meaning": "Condition, news",
+    "hindi_synonym": "दशा",
+    "part_of_speech": "noun"
+  },
+  "हिमालय": {
+    "transliteration": "himaalaya",
+    "english_meaning": "Himalaya mountains",
+    "hindi_synonym": "पर्वतराज",
+    "part_of_speech": "noun"
+  },
+  "हिरन": {
+    "transliteration": "hiran",
+    "english_meaning": "Deer",
+    "hindi_synonym": "मृग",
+    "part_of_speech": "noun"
+  },
+  "हिल": {
+    "transliteration": "hil",
+    "english_meaning": "Shake, move",
+    "hindi_synonym": "काँप",
+    "part_of_speech": "verb"
+  },
+  "होली": {
+    "transliteration": "holi",
+    "english_meaning": "Festival of colors",
+    "hindi_synonym": "रंगोत्सव",
+    "part_of_speech": "noun"
+  }
+}
