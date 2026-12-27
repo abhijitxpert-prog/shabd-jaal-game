@@ -395,16 +395,24 @@ export async function joinRoom(
       p_player_id: existingPlayerId ?? null,
     });
     if (error) {
-      if (error.message?.includes('ROOM_FULL')) {
+      const msg = error.message ?? '';
+      if (msg.includes('ROOM_FULL')) {
         throw new Error('This room already has 6 players.');
       }
-      throw error;
+      if (msg.toLowerCase().includes('not found')) {
+        throw new Error(`Room ${code} not found. Check the code on the TV screen.`);
+      }
+      throw new Error(msg || 'Unable to join room.');
     }
     return mapPlayer(data as PlayerRow);
   }
 
   const snap = readLocalSnapshot(code);
-  if (!snap) throw new Error(`Room ${code} not found. Open /tv first or check the code.`);
+  if (!snap) {
+    throw new Error(
+      `Room ${code} not found (Local Demo Mode — Supabase env vars are not active in this build).`,
+    );
+  }
 
   if (existingPlayerId) {
     const existing = snap.players.find((p) => p.id === existingPlayerId);

@@ -71,7 +71,7 @@ export function HomePage({ navigate }: HomePageProps) {
             </div>
             <button
               type="button"
-              onClick={() => navigate('/tv')}
+              onClick={() => navigate('/tv?new=1')}
               className="mt-6 w-full rounded-2xl bg-gradient-to-r from-saffron-500 to-marigold-500 px-6 py-4 font-display text-lg font-extrabold text-indigoInk-900 shadow-lg transition hover:brightness-110 active:scale-[0.98]"
             >
               Launch TV Lobby

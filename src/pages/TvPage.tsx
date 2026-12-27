@@ -73,6 +73,7 @@ export function TvPage({ navigate }: TvPageProps) {
   const [statusError, setStatusError] = useState<string | null>(null);
 
   const finalizedGuardRef = useRef<number>(0);
+  const initStartedRef = useRef(false);
   const lastStatusRef = useRef<string | null>(null);
   const lastTickRef = useRef<number>(-1);
   const keepAwakeRef = useRef<ReturnType<typeof createKeepAwakeController> | null>(null);
@@ -80,11 +81,14 @@ export function TvPage({ navigate }: TvPageProps) {
   const { room, players, submissions, flaggedWords, error, refresh } = useRoomLive(roomCode);
   const secondsLeft = useCountdown(room?.endsAt ?? null, room?.status === 'playing');
 
-  // Auto-create or restore room on mount
+  // Auto-create fresh room when ?new=1 is present, otherwise restore last room on mount
   useEffect(() => {
-    if (roomCode || creating) return;
+    if (roomCode || creating || initStartedRef.current) return;
+    initStartedRef.current = true;
     setCreating(true);
-    const saved = loadLastTvRoom();
+    const params = new URLSearchParams(window.location.search);
+    const forceNew = params.get('new') === '1';
+    const saved = forceNew ? null : loadLastTvRoom();
 
     const init = async () => {
       try {
