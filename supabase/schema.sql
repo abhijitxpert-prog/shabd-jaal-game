@@ -323,6 +323,11 @@ begin
     raise exception 'Room % not found', p_room_code;
   end if;
 
+  -- Ignore delayed finalization requests from a round that has already advanced.
+  if v_room.round_number <> p_round_number then
+    return null;
+  end if;
+
   -- Idempotent return if this round was already finalized
   if v_room.finalized_round >= p_round_number and v_room.round_summary is not null then
     return v_room.round_summary;

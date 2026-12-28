@@ -6,6 +6,7 @@ interface BoardViewProps {
   highlightPath?: readonly number[];
   hintIndices?: readonly number[];
   className?: string;
+  compact?: boolean;
 }
 
 export function BoardView({
@@ -14,13 +15,23 @@ export function BoardView({
   highlightPath = [],
   hintIndices = [],
   className = '',
+  compact = false,
 }: BoardViewProps) {
   const highlightSet = new Set(highlightPath);
   const hintSet = new Set(hintIndices);
 
-  const gapClass = gridSize === 4 ? 'gap-3 lg:gap-4' : 'gap-2 lg:gap-2.5';
-  const fontClass =
-    gridSize === 4
+  const gapClass = compact
+    ? gridSize === 4
+      ? 'gap-1'
+      : 'gap-0.5'
+    : gridSize === 4
+      ? 'gap-3 lg:gap-4'
+      : 'gap-2 lg:gap-2.5';
+  const fontClass = compact
+    ? gridSize === 4
+      ? 'text-[clamp(0.9rem,1.2vw,1.4rem)]'
+      : 'text-[clamp(0.75rem,1vw,1.1rem)]'
+    : gridSize === 4
       ? 'text-[clamp(2rem,4.6vw,4.3rem)]'
       : 'text-[clamp(1.35rem,2.7vw,2.6rem)]';
 
@@ -55,7 +66,9 @@ export function BoardView({
           return (
             <div
               key={`${idx}-${tile}`}
-              className={`relative flex items-center justify-center rounded-2xl font-hindi font-extrabold transition-transform duration-200 lg:rounded-3xl ${
+              className={`relative flex min-w-0 items-center justify-center ${
+                compact ? 'overflow-hidden' : ''
+              } rounded-2xl font-hindi font-extrabold transition-transform duration-200 lg:rounded-3xl ${
                 isHighlighted
                   ? 'akshara-tile-selected z-20 scale-[1.03]'
                   : isHint
@@ -63,7 +76,7 @@ export function BoardView({
                     : 'akshara-tile'
               }`}
             >
-              <span className={`leading-none ${fontClass}`}>{tile}</span>
+              <span className={`max-w-full leading-none ${fontClass}`}>{tile}</span>
               {orderNum >= 0 && (
                 <span className="absolute right-1.5 top-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-indigoInk-900/85 text-[11px] font-bold text-marigold-400 lg:h-6 lg:w-6 lg:text-xs">
                   {orderNum + 1}
