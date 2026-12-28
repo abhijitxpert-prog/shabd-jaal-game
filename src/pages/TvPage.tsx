@@ -525,7 +525,7 @@ export function TvPage({ navigate }: TvPageProps) {
                     Players ({players.length}/{MAX_PLAYERS})
                   </h2>
                   <span className="text-[10px] font-semibold text-teal-300">
-                    Player 1 controls rounds from their phone
+                    Player 1 controls rounds from their phone.
                   </span>
                 </div>
 
