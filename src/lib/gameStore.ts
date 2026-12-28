@@ -653,7 +653,7 @@ export async function submitWord(params: {
 export async function finalizeRound(
   roomCode: string,
   roundNumber: number,
-): Promise<RoundSummary> {
+): Promise<RoundSummary | null> {
   const code = sanitizeRoomCode(roomCode);
 
   if (isSupabaseConfigured && supabase) {
@@ -662,11 +662,12 @@ export async function finalizeRound(
       p_round_number: roundNumber,
     });
     if (error) throw error;
-    return data as RoundSummary;
+    return data as RoundSummary | null;
   }
 
   const snap = readLocalSnapshot(code);
   if (!snap) throw new Error('Room not found');
+  if (snap.room.roundNumber !== roundNumber) return null;
   if (snap.room.finalizedRound >= roundNumber && snap.room.roundSummary) {
     return snap.room.roundSummary;
   }
