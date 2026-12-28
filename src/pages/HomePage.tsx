@@ -97,6 +97,10 @@ export function HomePage({ navigate }: HomePageProps) {
             </span>
           ))}
         </div>
+        <div className="max-w-3xl rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-center text-[10px] font-semibold leading-relaxed text-parchment-200/80 sm:px-4 sm:text-xs">
+          <span className="mr-1 uppercase tracking-wider text-marigold-400">Rules:</span>
+          Swipe adjacent tiles to form Hindi words; use each tile once per word (minimum 2 tiles).
+        </div>
       </div>
     </div>
   );
