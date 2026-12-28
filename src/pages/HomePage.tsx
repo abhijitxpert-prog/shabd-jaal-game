@@ -1,7 +1,6 @@
 import { useState } from 'react';
-import { Monitor, Smartphone, Sparkles, Database, Laptop } from 'lucide-react';
+import { Monitor, Smartphone, Sparkles } from 'lucide-react';
 import { sanitizeRoomCode } from '../game';
-import { backendMode } from '../lib/gameStore';
 
 interface HomePageProps {
   navigate: (path: string) => void;
@@ -21,76 +20,46 @@ export function HomePage({ navigate }: HomePageProps) {
   };
 
   return (
-    <div className="bg-jaal-backdrop bg-jaal-pattern min-h-[100dvh] w-full px-5 py-8 text-parchment-50 sm:px-8 sm:py-12">
-      <div className="mx-auto flex max-w-5xl flex-col items-center">
-        {/* Status pill */}
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-parchment-200/20 bg-white/5 px-4 py-1.5 text-xs font-semibold tracking-wide text-parchment-200/90 backdrop-blur-sm">
-          {backendMode === 'supabase' ? (
-            <>
-              <Database className="h-3.5 w-3.5 text-emerald-400" />
-              Supabase Realtime Connected
-            </>
-          ) : (
-            <>
-              <Laptop className="h-3.5 w-3.5 text-marigold-400" />
-              Local Demo Mode (multi-tab sync active)
-            </>
-          )}
-        </div>
-
-        {/* Title lockup */}
+    <div className="bg-jaal-backdrop bg-jaal-pattern h-[100dvh] w-full overflow-hidden px-4 py-3 text-parchment-50 sm:px-6">
+      <div className="mx-auto flex h-full max-w-5xl flex-col items-center justify-center gap-4">
         <div className="text-center">
-          <div className="mb-2 inline-flex items-center gap-2 rounded-full bg-saffron-500/20 px-4 py-1 text-xs font-bold uppercase tracking-widest text-marigold-400">
+          <div className="mb-1 inline-flex items-center gap-2 rounded-full bg-saffron-500/20 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-marigold-400 sm:text-xs">
             <Sparkles className="h-3.5 w-3.5" />
             6-Player Hindi Akshara Boggle
           </div>
-          <h1 className="font-hindi text-5xl font-extrabold tracking-tight text-parchment-50 drop-shadow sm:text-7xl">
+          <h1 className="font-hindi text-4xl font-extrabold tracking-tight text-parchment-50 drop-shadow sm:text-6xl">
             शब्द जाल
           </h1>
-          <p className="mt-1 font-display text-2xl font-bold tracking-wider text-marigold-400 sm:text-3xl">
+          <p className="font-display text-xl font-bold tracking-wider text-marigold-400 sm:text-2xl">
             SHABD JAAL
-          </p>
-          <p className="mx-auto mt-3 max-w-xl text-sm text-parchment-200/80 sm:text-base">
-            Put the living room TV on <code className="rounded bg-white/10 px-1.5 py-0.5 text-marigold-400">/tv</code>,
-            scan the QR code from up to 6 phones, and race to swipe Hindi <em>akshara</em> words together.
           </p>
         </div>
 
-        {/* Primary Surface Cards */}
-        <div className="mt-10 grid w-full max-w-3xl gap-6 md:grid-cols-2">
-          <div className="flex flex-col justify-between rounded-3xl border border-marigold-400/30 bg-indigoInk-800/75 p-7 shadow-tv-card backdrop-blur-sm">
-            <div>
-              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-saffron-500/20 text-saffron-400">
-                <Monitor className="h-7 w-7" />
+        <div className="grid w-full max-w-3xl gap-3 sm:grid-cols-2 sm:gap-4">
+          <div className="rounded-2xl border border-marigold-400/30 bg-indigoInk-800/75 p-4 shadow-tv-card backdrop-blur-sm sm:p-5">
+            <div className="mb-3 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-saffron-500/20 text-saffron-400">
+                <Monitor className="h-5 w-5" />
               </div>
-              <h2 className="font-display text-2xl font-bold text-white">TV Host Screen</h2>
-              <p className="mt-2 text-sm text-parchment-200/75">
-                Designed for Fire TV Stick (Amazon Silk) in 1080p safe-area with QR lobby, synced countdown,
-                duplicate cancellations, word meanings, and Missed Gems reveal.
-              </p>
+              <h2 className="font-display text-lg font-bold text-white sm:text-xl">TV Lobby</h2>
             </div>
             <button
               type="button"
               onClick={() => navigate('/tv?new=1')}
-              className="mt-6 w-full rounded-2xl bg-gradient-to-r from-saffron-500 to-marigold-500 px-6 py-4 font-display text-lg font-extrabold text-indigoInk-900 shadow-lg transition hover:brightness-110 active:scale-[0.98]"
+              className="w-full rounded-xl bg-gradient-to-r from-saffron-500 to-marigold-500 px-4 py-3 font-display text-base font-extrabold text-indigoInk-900 shadow-lg transition hover:brightness-110 active:scale-[0.98]"
             >
               Launch TV Lobby
             </button>
           </div>
 
-          <div className="flex flex-col justify-between rounded-3xl border border-peacock-500/35 bg-indigoInk-800/75 p-7 shadow-tv-card backdrop-blur-sm">
-            <div>
-              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-peacock-500/20 text-teal-300">
-                <Smartphone className="h-7 w-7" />
+          <div className="rounded-2xl border border-peacock-500/35 bg-indigoInk-800/75 p-4 shadow-tv-card backdrop-blur-sm sm:p-5">
+            <div className="mb-3 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-peacock-500/20 text-teal-300">
+                <Smartphone className="h-5 w-5" />
               </div>
-              <h2 className="font-display text-2xl font-bold text-white">Join as Player</h2>
-              <p className="mt-2 text-sm text-parchment-200/75">
-                Mobile swipe controller tuned for iPhone Safari with drag-back undo, 72% inner hit-boxes,
-                reconnect support, and Player 1 host controls.
-              </p>
+              <h2 className="font-display text-lg font-bold text-white sm:text-xl">Join as Player</h2>
             </div>
-
-            <form onSubmit={handleJoin} className="mt-6 space-y-3">
+            <form onSubmit={handleJoin} className="space-y-2">
               <input
                 type="text"
                 inputMode="text"
@@ -99,21 +68,19 @@ export function HomePage({ navigate }: HomePageProps) {
                 placeholder="ROOM CODE (e.g. K7MP)"
                 value={joinCode}
                 onChange={(e) => setJoinCode(sanitizeRoomCode(e.target.value))}
-                className="w-full rounded-2xl border border-white/15 bg-indigoInk-900/80 px-4 py-3 text-center font-display text-lg font-bold tracking-[0.25em] text-white placeholder:text-sm placeholder:tracking-normal placeholder:text-parchment-200/40 focus:border-teal-400 focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-indigoInk-900/80 px-4 py-2.5 text-center font-display text-base font-bold tracking-[0.25em] text-white placeholder:text-xs placeholder:tracking-normal placeholder:text-parchment-200/40 focus:border-teal-400 focus:outline-none"
               />
               <button
                 type="submit"
-                className="w-full rounded-2xl bg-gradient-to-r from-peacock-500 to-teal-400 px-6 py-4 font-display text-lg font-extrabold text-indigoInk-900 shadow-lg transition hover:brightness-110 active:scale-[0.98]"
+                className="w-full rounded-xl bg-gradient-to-r from-peacock-500 to-teal-400 px-4 py-3 font-display text-base font-extrabold text-indigoInk-900 shadow-lg transition hover:brightness-110 active:scale-[0.98]"
               >
                 Open Controller
               </button>
             </form>
           </div>
         </div>
-
-        {/* Tile scoring legend */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-5 py-3 text-xs font-semibold text-parchment-200/80">
-          <span className="mr-1 uppercase tracking-wider text-marigold-400">Scoring Curve:</span>
+        <div className="flex max-w-3xl flex-wrap items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-[10px] font-semibold text-parchment-200/80 sm:gap-2 sm:px-4 sm:text-xs">
+          <span className="uppercase tracking-wider text-marigold-400">Scoring Curve:</span>
           {[
             ['2 tiles', '1 pt'],
             ['3 tiles', '2 pts'],
@@ -124,7 +91,7 @@ export function HomePage({ navigate }: HomePageProps) {
           ].map(([label, pts]) => (
             <span
               key={label}
-              className="rounded-lg bg-indigoInk-800/80 px-2.5 py-1 text-parchment-100"
+              className="rounded-lg bg-indigoInk-800/80 px-2 py-1 text-parchment-100"
             >
               {label}: <strong className="text-marigold-400">{pts}</strong>
             </span>

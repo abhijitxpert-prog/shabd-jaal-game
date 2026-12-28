@@ -11,7 +11,9 @@ import {
   Volume2,
   VolumeX,
   BookOpen,
+  Home,
   Lightbulb,
+  LogOut,
 } from 'lucide-react';
 import {
   getWordMeaning,
@@ -27,6 +29,7 @@ import {
   backendMode,
   createRoom,
   finalizeRound,
+  returnToLobby,
   startNewRound,
   updateRoomSettings,
 } from '../lib/gameStore';
@@ -37,7 +40,7 @@ import {
   playTick,
   unlockAudio,
 } from '../lib/audio';
-import { loadLastTvRoom, saveLastTvRoom } from '../lib/session';
+import { clearLastTvRoom, loadLastTvRoom, saveLastTvRoom } from '../lib/session';
 import { createKeepAwakeController, type WakeLockMode } from '../lib/wakeLock';
 import { BoardView } from '../components/BoardView';
 import { QrCodeBox } from '../components/QrCodeBox';
@@ -209,6 +212,26 @@ export function TvPage({ navigate }: TvPageProps) {
     }
   };
 
+  const handleExitGame = () => {
+    clearLastTvRoom();
+    navigate('/');
+  };
+
+  const handleReturnToLobby = async () => {
+    if (!room || room.status === 'lobby') return;
+    setBusy(true);
+    setStatusError(null);
+    try {
+      await returnToLobby(room.code);
+      finalizedGuardRef.current = 0;
+      await refresh();
+    } catch (err) {
+      setStatusError(err instanceof Error ? err.message : 'Could not return to the room lobby.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const handleStartRound = useCallback(async () => {
     if (!room || !dict) return;
     unlockAudio();
@@ -349,35 +372,52 @@ export function TvPage({ navigate }: TvPageProps) {
   }, [flaggedWords, room]);
 
   return (
-    <div className="bg-jaal-backdrop bg-jaal-pattern min-h-screen w-full text-parchment-50">
-      <div className="tv-safe-area flex flex-col justify-between gap-5">
+    <div className="bg-jaal-backdrop bg-jaal-pattern min-h-[100dvh] w-full text-parchment-50">
+      <div className="tv-safe-area flex flex-col justify-between gap-3">
         {/* Top TV Header Bar */}
-        <header className="flex flex-wrap items-center justify-between gap-4">
+        <header className="flex flex-wrap items-center justify-between gap-2">
           <button
             type="button"
             onClick={() => navigate('/')}
-            className="flex items-center gap-3 text-left transition hover:opacity-90"
+            className="flex items-center gap-2 text-left transition hover:opacity-90"
           >
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-saffron-500 to-marigold-400 font-hindi text-2xl font-extrabold text-indigoInk-900 shadow-lg">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-saffron-500 to-marigold-400 font-hindi text-xl font-extrabold text-indigoInk-900 shadow-lg">
               श
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="font-hindi text-2xl font-extrabold leading-none text-white lg:text-3xl">
+                <h1 className="font-hindi text-xl font-extrabold leading-none text-white lg:text-2xl">
                   शब्द जाल
                 </h1>
-                <span className="font-display text-lg font-bold tracking-wider text-marigold-400 lg:text-xl">
+                <span className="font-display text-sm font-bold tracking-wider text-marigold-400 lg:text-base">
                   SHABD JAAL
                 </span>
               </div>
-              <p className="mt-0.5 text-xs font-semibold text-parchment-200/70">
+              <p className="text-[10px] font-semibold text-parchment-200/70">
                 {room ? `Room ${room.code} • Round ${Math.max(1, room.roundNumber || 1)}` : 'Starting lobby…'}
                 {backendMode === 'local' ? ' • Local Demo Mode' : ''}
               </p>
             </div>
           </button>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-end gap-1.5">
+            <button
+              type="button"
+              onClick={handleReturnToLobby}
+              disabled={busy || !room}
+              className="inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/10 px-2.5 py-2 text-[11px] font-bold text-parchment-100 transition hover:bg-white/20 sm:text-xs"
+            >
+              <Home className="h-3.5 w-3.5" />
+              Return to Lobby
+            </button>
+            <button
+              type="button"
+              onClick={handleExitGame}
+              className="inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/10 px-2.5 py-2 text-[11px] font-bold text-parchment-100 transition hover:bg-white/20 sm:text-xs"
+            >
+              <LogOut className="h-3.5 w-3.5" />
+              Exit Game
+            </button>
             {/* Wake-lock status pill */}
             <div
               title="Keep-Awake protects Fire TV Silk from dimming"
@@ -444,51 +484,51 @@ export function TvPage({ navigate }: TvPageProps) {
         {/* LOBBY STATE                                                       */}
         {/* ================================================================= */}
         {room && room.status === 'lobby' && (
-          <main className="grid flex-1 items-center gap-6 lg:grid-cols-12">
+          <main className="grid flex-1 items-center gap-3 lg:grid-cols-12">
             {/* Left: QR Code & Room Code */}
-            <section className="flex flex-col items-center rounded-[2rem] border border-marigold-400/30 bg-indigoInk-800/70 p-6 text-center shadow-tv-card backdrop-blur-sm lg:col-span-5 lg:p-8">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-saffron-500/20 px-3 py-1 text-xs font-bold uppercase tracking-widest text-marigold-400">
+            <section className="flex flex-col items-center rounded-2xl border border-marigold-400/30 bg-indigoInk-800/70 p-3 text-center shadow-tv-card backdrop-blur-sm lg:col-span-5 lg:p-4">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-saffron-500/20 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-marigold-400">
                 Scan with iPhone Camera
               </span>
 
-              <div className="mt-5">
-                <QrCodeBox value={joinUrl} size={230} />
+              <div className="mt-2">
+                <QrCodeBox value={joinUrl} size={180} />
               </div>
 
-              <div className="mt-5">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-parchment-200/60">
+              <div className="mt-2">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-parchment-200/60">
                   Room Code
                 </p>
-                <div className="font-display text-6xl font-extrabold tracking-[0.22em] text-marigold-400 drop-shadow lg:text-7xl">
+                <div className="font-display text-5xl font-extrabold tracking-[0.22em] text-marigold-400 drop-shadow lg:text-6xl">
                   {room.code}
                 </div>
-                <p className="mt-1 text-xs font-medium text-parchment-200/65 break-all">
+                <p className="mt-1 text-[10px] font-medium text-parchment-200/65 break-all">
                   {joinUrl}
                 </p>
               </div>
             </section>
 
             {/* Right: 6 Player Slots + Settings + Start */}
-            <section className="flex h-full flex-col justify-between gap-5 lg:col-span-7">
-              <div className="rounded-[2rem] border border-white/10 bg-indigoInk-800/70 p-6 shadow-tv-card backdrop-blur-sm">
-                <div className="mb-4 flex items-center justify-between">
-                  <h2 className="flex items-center gap-2 font-display text-2xl font-bold text-white">
-                    <Users className="h-6 w-6 text-marigold-400" />
+            <section className="flex h-full flex-col justify-start gap-2 lg:col-span-7">
+              <div className="rounded-2xl border border-white/10 bg-indigoInk-800/70 p-3 shadow-tv-card backdrop-blur-sm">
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <h2 className="flex items-center gap-2 font-display text-lg font-bold text-white">
+                    <Users className="h-5 w-5 text-marigold-400" />
                     Players ({players.length}/{MAX_PLAYERS})
                   </h2>
-                  <span className="text-xs font-semibold text-teal-300">
+                  <span className="text-[10px] font-semibold text-teal-300">
                     Player 1 controls rounds from their phone
                   </span>
                 </div>
 
-                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+                <div className="grid grid-cols-3 gap-2">
                   {Array.from({ length: MAX_PLAYERS }, (_, i) => {
                     const slot = i + 1;
                     const player = players.find((p) => p.slotNumber === slot);
                     return (
                       <div
                         key={slot}
-                        className={`flex min-h-[96px] flex-col justify-between rounded-2xl border p-4 transition-all ${
+                        className={`flex min-h-[66px] flex-col justify-between rounded-xl border p-2 transition-all ${
                           player
                             ? 'animate-pop border-parchment-200/30 bg-white/10 shadow-md'
                             : 'border-dashed border-white/15 bg-white/[0.03]'
@@ -513,7 +553,7 @@ export function TvPage({ navigate }: TvPageProps) {
                             <ShieldCheck className="h-4 w-4 text-emerald-400" />
                           )}
                         </div>
-                        <div className="mt-2 truncate font-display text-lg font-bold text-white">
+                        <div className="mt-1 truncate font-display text-sm font-bold text-white">
                           {player ? player.nickname : 'Waiting…'}
                         </div>
                       </div>
@@ -522,33 +562,33 @@ export function TvPage({ navigate }: TvPageProps) {
                 </div>
               </div>
 
-              {/* Game Settings & Start Round */}
-              <div className="rounded-[2rem] border border-white/10 bg-indigoInk-800/70 p-6 shadow-tv-card backdrop-blur-sm">
-                <div className="grid gap-4 sm:grid-cols-3">
-                  <div>
-                    <p className="mb-2 text-xs font-bold uppercase tracking-wider text-parchment-200/65">
-                      Round Length
-                    </p>
-                    <div className="flex gap-2">
-                      {([90, 120, 180] as RoundDuration[]).map((sec) => (
-                        <button
-                          key={sec}
-                          type="button"
-                          onClick={() => handleSettingChange({ roundDurationSec: sec })}
-                          className={`flex-1 rounded-xl py-2.5 text-sm font-extrabold transition ${
-                            room.roundDurationSec === sec
-                              ? 'bg-marigold-400 text-indigoInk-900'
-                              : 'bg-white/10 text-parchment-100 hover:bg-white/20'
-                          }`}
-                        >
-                          {sec}s
-                        </button>
-                      ))}
-                    </div>
-                  </div>
+              <div className="rounded-2xl border border-marigold-400/25 bg-indigoInk-800/70 px-3 py-2 shadow-tv-card backdrop-blur-sm">
+                <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-parchment-200/65">
+                  Round Length
+                </p>
+                <div className="flex gap-2">
+                  {([90, 120, 180] as RoundDuration[]).map((sec) => (
+                    <button
+                      key={sec}
+                      type="button"
+                      onClick={() => handleSettingChange({ roundDurationSec: sec })}
+                      className={`flex-1 rounded-lg py-2 text-xs font-extrabold transition ${
+                        room.roundDurationSec === sec
+                          ? 'bg-marigold-400 text-indigoInk-900'
+                          : 'bg-white/10 text-parchment-100 hover:bg-white/20'
+                      }`}
+                    >
+                      {sec}s
+                    </button>
+                  ))}
+                </div>
+              </div>
 
+              {/* Game Settings & Start Round */}
+              <div className="rounded-2xl border border-white/10 bg-indigoInk-800/70 p-3 shadow-tv-card backdrop-blur-sm">
+                <div className="grid gap-2 sm:grid-cols-2">
                   <div>
-                    <p className="mb-2 text-xs font-bold uppercase tracking-wider text-parchment-200/65">
+                    <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-parchment-200/65">
                       Grid Preset
                     </p>
                     <div className="flex gap-2">
@@ -557,7 +597,7 @@ export function TvPage({ navigate }: TvPageProps) {
                           key={sz}
                           type="button"
                           onClick={() => handleSettingChange({ gridSize: sz })}
-                          className={`flex-1 rounded-xl py-2.5 text-sm font-extrabold transition ${
+                          className={`flex-1 rounded-lg py-2 text-[10px] font-extrabold transition ${
                             room.gridSize === sz
                               ? 'bg-peacock-500 text-white'
                               : 'bg-white/10 text-parchment-100 hover:bg-white/20'
@@ -570,13 +610,13 @@ export function TvPage({ navigate }: TvPageProps) {
                   </div>
 
                   <div>
-                    <p className="mb-2 text-xs font-bold uppercase tracking-wider text-parchment-200/65">
+                    <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-parchment-200/65">
                       Kid Helper
                     </p>
                     <button
                       type="button"
                       onClick={() => handleSettingChange({ juniorMode: !room.juniorMode })}
-                      className={`flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-extrabold transition ${
+                      className={`flex w-full items-center justify-center gap-2 rounded-lg py-2 text-xs font-extrabold transition ${
                         room.juniorMode
                           ? 'bg-teal-400 text-indigoInk-900'
                           : 'bg-white/10 text-parchment-100 hover:bg-white/20'
@@ -592,7 +632,7 @@ export function TvPage({ navigate }: TvPageProps) {
                   type="button"
                   onClick={handleStartRound}
                   disabled={busy || !dict}
-                  className="mt-5 flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-saffron-500 via-marigold-400 to-saffron-400 px-8 py-4 font-display text-2xl font-extrabold text-indigoInk-900 shadow-xl transition hover:brightness-110 active:scale-[0.99] disabled:opacity-60"
+                  className="mt-3 flex w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-saffron-500 via-marigold-400 to-saffron-400 px-6 py-3 font-display text-xl font-extrabold text-indigoInk-900 shadow-xl transition hover:brightness-110 active:scale-[0.99] disabled:opacity-60"
                 >
                   <Play className="h-6 w-6 fill-current" />
                   {busy ? 'Generating Board…' : 'Start Round'}

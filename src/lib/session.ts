@@ -63,3 +63,11 @@ export function saveLastTvRoom(roomCode: string): void {
     // Ignore storage errors
   }
 }
+
+export function clearLastTvRoom(): void {
+  try {
+    localStorage.removeItem(TV_ROOM_KEY);
+  } catch {
+    // Ignore storage errors
+  }
+}

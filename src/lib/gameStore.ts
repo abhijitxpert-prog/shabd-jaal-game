@@ -397,12 +397,15 @@ export async function joinRoom(
     if (error) {
       const msg = error.message ?? '';
       if (msg.includes('ROOM_FULL')) {
-        throw new Error('This room already has 6 players.');
+        throw Object.assign(new Error('This room already has 6 players.'), { backendError: error });
       }
       if (msg.toLowerCase().includes('not found')) {
-        throw new Error(`Room ${code} not found. Check the code on the TV screen.`);
+        throw Object.assign(
+          new Error(`Room ${code} not found. Check the code on the TV screen.`),
+          { backendError: error },
+        );
       }
-      throw new Error(msg || 'Unable to join room.');
+      throw Object.assign(new Error(msg || 'Unable to join room.'), { backendError: error });
     }
     return mapPlayer(data as PlayerRow);
   }

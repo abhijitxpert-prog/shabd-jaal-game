@@ -38,12 +38,12 @@
   background-position: 0 0, 0 19px, 19px -19px, -19px 0;
 }
 
-/* 1080p TV safe-area (5% outer margin so older TVs never clip) */
+/* Compact TV margins keep the lobby visible within the available viewport. */
 .tv-safe-area {
   box-sizing: border-box;
   width: 100%;
-  min-height: 100vh;
-  padding: 5vh 5vw;
+  min-height: 100dvh;
+  padding: max(12px, 2vh) max(16px, 2vw);
 }
 
 /* iPhone Safari swipe gesture lock */

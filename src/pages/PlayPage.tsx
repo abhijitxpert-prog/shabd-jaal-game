@@ -3,6 +3,7 @@ import {
   CheckCircle2,
   Crown,
   Flag,
+  Home,
   Lightbulb,
   LogOut,
   Play,
@@ -29,6 +30,7 @@ import {
   finalizeRound,
   flagWordForFamilyReview,
   joinRoom,
+  returnToLobby,
   startNewRound,
   submitWord,
   togglePlayerReady,
@@ -52,10 +54,73 @@ interface PlayPageProps {
   navigate: (path: string) => void;
 }
 
+function PageActions({ onReturn, onExit }: { onReturn: () => void; onExit: () => void }) {
+  return (
+    <div className="flex items-center gap-1">
+      <button
+        type="button"
+        onClick={onReturn}
+        aria-label="Return to lobby"
+        title="Return to lobby"
+        className="inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/10 px-2 py-1.5 text-[10px] font-bold text-parchment-100 transition hover:bg-white/20 sm:text-xs"
+      >
+        <Home className="h-3.5 w-3.5" />
+        <span className="hidden sm:inline">Return to Lobby</span>
+        <span className="sm:hidden">Lobby</span>
+      </button>
+      <button
+        type="button"
+        onClick={onExit}
+        aria-label="Exit game"
+        title="Exit game"
+        className="inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/10 px-2 py-1.5 text-[10px] font-bold text-parchment-100 transition hover:bg-white/20 sm:text-xs"
+      >
+        <LogOut className="h-3.5 w-3.5" />
+        <span className="hidden sm:inline">Exit Game</span>
+        <span className="sm:hidden">Exit</span>
+      </button>
+    </div>
+  );
+}
+
 function formatClock(totalSec: number): string {
   const m = Math.floor(totalSec / 60);
   const s = totalSec % 60;
   return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function formatErrorDetails(error: unknown): string {
+  if (error instanceof Error) {
+    const diagnostic = error as Error & {
+      backendError?: unknown;
+      code?: unknown;
+      details?: unknown;
+      hint?: unknown;
+      status?: unknown;
+    };
+    const lines = [`${error.name}: ${error.message}`];
+    for (const key of ['code', 'status', 'details', 'hint'] as const) {
+      const value = diagnostic[key];
+      if (value !== undefined && value !== null && value !== '') {
+        lines.push(`${key}: ${String(value)}`);
+      }
+    }
+    if (diagnostic.backendError !== undefined) {
+      try {
+        lines.push(`Backend error:\n${JSON.stringify(diagnostic.backendError, null, 2)}`);
+      } catch {
+        lines.push(`Backend error: ${String(diagnostic.backendError)}`);
+      }
+    }
+    if (error.stack) lines.push(`Stack:\n${error.stack}`);
+    return lines.join('\n');
+  }
+
+  try {
+    return JSON.stringify(error, null, 2) ?? String(error);
+  } catch {
+    return String(error);
+  }
 }
 
 export function PlayPage({ navigate }: PlayPageProps) {
@@ -77,7 +142,9 @@ export function PlayPage({ navigate }: PlayPageProps) {
   });
   const [joining, setJoining] = useState(false);
   const [joinError, setJoinError] = useState<string | null>(null);
+  const [joinErrorDetails, setJoinErrorDetails] = useState<string | null>(null);
   const [busyAction, setBusyAction] = useState(false);
+  const [pageError, setPageError] = useState<string | null>(null);
 
   // Active round swipe states
   const [previewWord, setPreviewWord] = useState('');
@@ -199,6 +266,8 @@ export function PlayPage({ navigate }: PlayPageProps) {
   const handleJoin = async (e: React.FormEvent) => {
     e.preventDefault();
     unlockAudio();
+    setJoinError(null);
+    setJoinErrorDetails(null);
     const cleanCode = sanitizeRoomCode(codeInput);
     const cleanName = nicknameInput.trim();
     if (cleanCode.length !== 4) {
@@ -225,6 +294,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
       window.history.replaceState({}, '', `/play?room=${joined.roomCode}`);
     } catch (err) {
       setJoinError(err instanceof Error ? err.message : 'Unable to join room.');
+      setJoinErrorDetails(formatErrorDetails(err));
     } finally {
       setJoining(false);
     }
@@ -235,6 +305,31 @@ export function PlayPage({ navigate }: PlayPageProps) {
     setActiveRoomCode(null);
     setPlayerId(null);
     setMyLocalWords([]);
+  };
+
+  const handleExitGame = () => {
+    handleLeave();
+    navigate('/');
+  };
+
+  const handleReturnToLobby = async () => {
+    if (!room) {
+      navigate('/');
+      return;
+    }
+    if (room.status === 'lobby') return;
+
+    setBusyAction(true);
+    setPageError(null);
+    try {
+      await returnToLobby(room.code);
+      finalizedRef.current = 0;
+      await refresh();
+    } catch (err) {
+      setPageError(err instanceof Error ? err.message : 'Could not return to the room lobby.');
+    } finally {
+      setBusyAction(false);
+    }
   };
 
   const handleHostStart = async () => {
@@ -398,12 +493,12 @@ export function PlayPage({ navigate }: PlayPageProps) {
   // -------------------------------------------------------------------------
   if (!activeRoomCode || !playerId || (!me && !room)) {
     return (
-      <div className="bg-jaal-backdrop bg-jaal-pattern safe-pt safe-pb flex min-h-[100dvh] flex-col justify-between px-5 py-6 text-parchment-50">
-        <header className="flex items-center justify-between">
+      <div className="bg-jaal-backdrop bg-jaal-pattern safe-pt safe-pb flex h-[100dvh] flex-col justify-between overflow-hidden px-3 py-3 text-parchment-50 sm:px-5">
+        <header className="flex items-center justify-between gap-2">
           <button
             type="button"
             onClick={() => navigate('/')}
-            className="flex items-center gap-2.5 text-left"
+            className="flex min-w-0 items-center gap-2.5 text-left"
           >
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-saffron-500 to-marigold-400 font-hindi text-xl font-extrabold text-indigoInk-900">
               श
@@ -415,17 +510,18 @@ export function PlayPage({ navigate }: PlayPageProps) {
               </div>
             </div>
           </button>
+          <PageActions onReturn={handleReturnToLobby} onExit={handleExitGame} />
         </header>
 
-        <main className="mx-auto my-auto w-full max-w-sm rounded-[2rem] border border-marigold-400/30 bg-indigoInk-800/85 p-6 shadow-tv-card backdrop-blur-sm">
-          <h1 className="font-display text-2xl font-extrabold text-white">Join the Game</h1>
-          <p className="mt-1 text-sm text-parchment-200/75">
+        <main className="mx-auto my-auto w-full max-w-sm rounded-2xl border border-marigold-400/30 bg-indigoInk-800/85 p-4 shadow-tv-card backdrop-blur-sm">
+          <h1 className="font-display text-xl font-extrabold text-white">Join the Game</h1>
+          <p className="mt-1 text-xs text-parchment-200/75">
             Enter your name and the 4-character code on the TV.
           </p>
 
-          <form onSubmit={handleJoin} className="mt-6 space-y-4">
+          <form onSubmit={handleJoin} className="mt-4 space-y-3">
             <div>
-              <label className="mb-1.5 block text-xs font-bold uppercase tracking-wider text-parchment-200/70">
+              <label className="mb-1 block text-[10px] font-bold uppercase tracking-wider text-parchment-200/70">
                 Room Code
               </label>
               <input
@@ -436,12 +532,12 @@ export function PlayPage({ navigate }: PlayPageProps) {
                 value={codeInput}
                 onChange={(e) => setCodeInput(sanitizeRoomCode(e.target.value))}
                 placeholder="ABCD"
-                className="w-full rounded-2xl border border-white/15 bg-indigoInk-900/90 px-4 py-3.5 text-center font-display text-2xl font-extrabold tracking-[0.28em] text-marigold-400 placeholder:text-parchment-200/30 focus:border-marigold-400 focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-indigoInk-900/90 px-4 py-2.5 text-center font-display text-xl font-extrabold tracking-[0.28em] text-marigold-400 placeholder:text-parchment-200/30 focus:border-marigold-400 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-bold uppercase tracking-wider text-parchment-200/70">
+              <label className="mb-1 block text-[10px] font-bold uppercase tracking-wider text-parchment-200/70">
                 Your Nickname
               </label>
               <input
@@ -451,29 +547,35 @@ export function PlayPage({ navigate }: PlayPageProps) {
                 value={nicknameInput}
                 onChange={(e) => setNicknameInput(e.target.value)}
                 placeholder="e.g. Aarav, Nani, Papa"
-                className="w-full rounded-2xl border border-white/15 bg-indigoInk-900/90 px-4 py-3.5 text-base font-bold text-white placeholder:text-parchment-200/35 focus:border-teal-400 focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-indigoInk-900/90 px-4 py-2.5 text-sm font-bold text-white placeholder:text-parchment-200/35 focus:border-teal-400 focus:outline-none"
               />
             </div>
 
             {joinError && (
-              <div className="rounded-xl border border-lotus-500/40 bg-lotus-500/15 px-3.5 py-2.5 text-xs font-semibold text-rose-200">
-                {joinError}
+              <div className="rounded-xl border border-lotus-500/40 bg-lotus-500/15 px-3.5 py-2.5 text-xs text-rose-200">
+                <p className="font-semibold">{joinError}</p>
+                {joinErrorDetails && (
+                  <details className="mt-2">
+                    <summary className="cursor-pointer font-semibold">Technical error details</summary>
+                    <pre className="jaal-scroll mt-1 max-h-36 overflow-auto whitespace-pre-wrap break-words rounded-lg bg-black/20 p-2 text-[10px] leading-relaxed">
+                      {joinErrorDetails}
+                    </pre>
+                  </details>
+                )}
               </div>
             )}
 
             <button
               type="submit"
               disabled={joining}
-              className="w-full rounded-2xl bg-gradient-to-r from-saffron-500 to-marigold-400 py-4 font-display text-lg font-extrabold text-indigoInk-900 shadow-lg transition active:scale-[0.98] disabled:opacity-60"
+              className="w-full rounded-xl bg-gradient-to-r from-saffron-500 to-marigold-400 py-3 font-display text-base font-extrabold text-indigoInk-900 shadow-lg transition active:scale-[0.98] disabled:opacity-60"
             >
               {joining ? 'Joining…' : 'Join Lobby'}
             </button>
           </form>
         </main>
 
-        <footer className="text-center text-xs text-parchment-200/50">
-          Up to 6 players • Best on iPhone Safari portrait
-        </footer>
+        <div />
       </div>
     );
   }
@@ -487,7 +589,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
     return (
       <div className="bg-jaal-backdrop swipe-lock safe-pt safe-pb flex h-[100dvh] w-full flex-col justify-between overflow-hidden px-3.5 text-parchment-50">
         {/* Compact Top HUD */}
-        <header className="flex items-center justify-between gap-2 pb-1">
+        <header className="flex items-center justify-between gap-1 pb-1">
           <div className="flex items-center gap-2 min-w-0">
             <span
               className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold text-white"
@@ -505,16 +607,24 @@ export function PlayPage({ navigate }: PlayPageProps) {
             </div>
           </div>
 
-          <div
-            className={`rounded-xl px-3.5 py-1.5 font-display text-xl font-extrabold tabular-nums ${
-              isUrgent
-                ? 'animate-pulse-soft bg-lotus-500/25 text-rose-300'
-                : 'bg-indigoInk-800/90 text-marigold-400'
-            }`}
-          >
-            {formatClock(secondsLeft)}
+          <div className="flex shrink-0 items-center gap-1">
+            <PageActions onReturn={handleReturnToLobby} onExit={handleExitGame} />
+            <div
+              className={`rounded-xl px-2 py-1.5 font-display text-lg font-extrabold tabular-nums ${
+                isUrgent
+                  ? 'animate-pulse-soft bg-lotus-500/25 text-rose-300'
+                  : 'bg-indigoInk-800/90 text-marigold-400'
+              }`}
+            >
+              {formatClock(secondsLeft)}
+            </div>
           </div>
         </header>
+        {pageError && (
+          <div className="rounded-xl border border-lotus-500/40 bg-lotus-500/15 px-3 py-2 text-xs font-semibold text-rose-200">
+            {pageError}
+          </div>
+        )}
 
         {/* Live Swipe Word Preview + Instant Feedback */}
         <div className="relative flex min-h-[58px] flex-col items-center justify-center py-1">
@@ -615,33 +725,31 @@ export function PlayPage({ navigate }: PlayPageProps) {
   // -------------------------------------------------------------------------
   if (room && room.status === 'lobby') {
     return (
-      <div className="bg-jaal-backdrop bg-jaal-pattern safe-pt safe-pb flex min-h-[100dvh] flex-col justify-between px-5 py-5 text-parchment-50">
-        <header className="flex items-center justify-between">
+      <div className="bg-jaal-backdrop bg-jaal-pattern safe-pt safe-pb flex h-[100dvh] flex-col overflow-hidden px-3 py-2 text-parchment-50 sm:px-5">
+        <header className="flex shrink-0 items-center justify-between gap-2">
           <div>
             <div className="text-xs font-bold uppercase tracking-widest text-marigold-400">
               Room {room.code}
             </div>
-            <h1 className="font-display text-2xl font-extrabold text-white">
+            <h1 className="font-display text-xl font-extrabold text-white">
               Hi, {me?.nickname ?? 'Player'}!
             </h1>
           </div>
-          <button
-            type="button"
-            onClick={handleLeave}
-            className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-parchment-200"
-            aria-label="Leave room"
-          >
-            <LogOut className="h-4 w-4" />
-          </button>
+          <PageActions onReturn={handleReturnToLobby} onExit={handleExitGame} />
         </header>
+        {pageError && (
+          <div className="rounded-xl border border-lotus-500/40 bg-lotus-500/15 px-3 py-2 text-xs font-semibold text-rose-200">
+            {pageError}
+          </div>
+        )}
 
-        <main className="my-6 space-y-4">
-          <div className="rounded-3xl border border-white/10 bg-indigoInk-800/80 p-5 text-center shadow-tv-card">
-            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl text-xl font-extrabold text-white" style={{ backgroundColor: me?.avatarColor ?? '#F97316' }}>
+        <main className="my-2 flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto">
+          <div className="shrink-0 rounded-2xl border border-white/10 bg-indigoInk-800/80 p-3 text-center shadow-tv-card">
+            <div className="mx-auto mb-1 flex h-10 w-10 items-center justify-center rounded-xl text-lg font-extrabold text-white" style={{ backgroundColor: me?.avatarColor ?? '#F97316' }}>
               {me?.slotNumber ?? 1}
             </div>
             <div className="flex items-center justify-center gap-2">
-              <span className="font-display text-xl font-bold text-white">
+              <span className="font-display text-lg font-bold text-white">
                 Player {me?.slotNumber ?? 1}
               </span>
               {isHost && (
@@ -651,7 +759,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
                 </span>
               )}
             </div>
-            <p className="mt-1 text-sm text-parchment-200/75">
+            <p className="mt-1 text-xs text-parchment-200/75">
               {players.length}/6 players joined • {room.gridSize}×{room.gridSize} • {room.roundDurationSec}s
             </p>
 
@@ -659,7 +767,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
               <button
                 type="button"
                 onClick={() => togglePlayerReady(room.code, me.id, !me.isReady)}
-                className={`mt-4 inline-flex items-center gap-2 rounded-2xl px-5 py-2.5 text-sm font-extrabold transition ${
+                className={`mt-2 inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-extrabold transition ${
                   me.isReady
                     ? 'bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-400/40'
                     : 'bg-white/10 text-parchment-200'
@@ -673,9 +781,9 @@ export function PlayPage({ navigate }: PlayPageProps) {
 
           {/* Host Controls on Player 1's phone so Fire TV remote isn't needed */}
           {isHost ? (
-            <div className="space-y-4 rounded-3xl border border-marigold-400/30 bg-indigoInk-800/80 p-5 shadow-tv-card">
-              <h2 className="flex items-center gap-2 font-display text-lg font-bold text-marigold-400">
-                <Crown className="h-5 w-5" />
+            <div className="shrink-0 space-y-2 rounded-2xl border border-marigold-400/30 bg-indigoInk-800/80 p-3 shadow-tv-card">
+              <h2 className="flex items-center gap-2 font-display text-sm font-bold text-marigold-400">
+                <Crown className="h-4 w-4" />
                 Host Controls
               </h2>
 
@@ -685,7 +793,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
                     key={sec}
                     type="button"
                     onClick={() => handleHostSetting({ roundDurationSec: sec })}
-                    className={`rounded-xl py-2.5 text-sm font-extrabold ${
+                    className={`rounded-lg py-2 text-xs font-extrabold ${
                       room.roundDurationSec === sec
                         ? 'bg-marigold-400 text-indigoInk-900'
                         : 'bg-white/10 text-parchment-100'
@@ -702,7 +810,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
                     key={sz}
                     type="button"
                     onClick={() => handleHostSetting({ gridSize: sz })}
-                    className={`rounded-xl py-2.5 text-sm font-extrabold ${
+                    className={`rounded-lg py-2 text-xs font-extrabold ${
                       room.gridSize === sz
                         ? 'bg-peacock-500 text-white'
                         : 'bg-white/10 text-parchment-100'
@@ -716,7 +824,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
               <button
                 type="button"
                 onClick={() => handleHostSetting({ juniorMode: !room.juniorMode })}
-                className={`flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-bold ${
+                className={`flex w-full items-center justify-center gap-2 rounded-lg py-2 text-xs font-bold ${
                   room.juniorMode
                     ? 'bg-teal-400 text-indigoInk-900'
                     : 'bg-white/10 text-parchment-100'
@@ -730,22 +838,20 @@ export function PlayPage({ navigate }: PlayPageProps) {
                 type="button"
                 onClick={handleHostStart}
                 disabled={busyAction || !dict}
-                className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-saffron-500 to-marigold-400 py-4 font-display text-xl font-extrabold text-indigoInk-900 shadow-lg active:scale-[0.98] disabled:opacity-60"
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-saffron-500 to-marigold-400 py-2.5 font-display text-base font-extrabold text-indigoInk-900 shadow-lg active:scale-[0.98] disabled:opacity-60"
               >
                 <Play className="h-5 w-5 fill-current" />
                 {busyAction ? 'Starting…' : 'Start Round'}
               </button>
             </div>
           ) : (
-            <div className="rounded-3xl border border-white/10 bg-white/5 p-5 text-center text-sm text-parchment-200/75">
+            <div className="rounded-2xl border border-white/10 bg-white/5 p-3 text-center text-xs text-parchment-200/75">
               Waiting for the host to start Round 1… Watch the TV!
             </div>
           )}
         </main>
 
-        <div className="text-center text-xs text-parchment-200/50">
-          Keep your phone awake and unlocked during the round
-        </div>
+        <div className="h-1 shrink-0" />
       </div>
     );
   }
@@ -755,7 +861,7 @@ export function PlayPage({ navigate }: PlayPageProps) {
   // -------------------------------------------------------------------------
   return (
     <div className="bg-jaal-backdrop bg-jaal-pattern safe-pt safe-pb flex min-h-[100dvh] flex-col gap-4 px-4 py-5 text-parchment-50">
-      <header className="flex items-center justify-between">
+      <header className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-marigold-400">
             Round {room?.roundNumber ?? 1} Complete
@@ -775,7 +881,13 @@ export function PlayPage({ navigate }: PlayPageProps) {
             </div>
           </div>
         </div>
+        <PageActions onReturn={handleReturnToLobby} onExit={handleExitGame} />
       </header>
+      {pageError && (
+        <div className="rounded-xl border border-lotus-500/40 bg-lotus-500/15 px-3 py-2 text-xs font-semibold text-rose-200">
+          {pageError}
+        </div>
+      )}
 
       {/* Host Next Round Button */}
       {isHost && room && (
