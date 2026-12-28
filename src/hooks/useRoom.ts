@@ -107,27 +107,21 @@ export function useRoomLive(roomCode: string | null) {
 }
 
 export function useCountdown(endsAt: string | null, active: boolean): number {
-  const compute = useCallback(() => {
-    if (!endsAt) return 0;
-    const ms = new Date(endsAt).getTime() - getSyncedNowMs();
-    return Math.max(0, Math.ceil(ms / 1000));
-  }, [endsAt]);
-
-  const [secondsLeft, setSecondsLeft] = useState<number>(() => (active ? compute() : 0));
+  const [, setTick] = useState(0);
 
   useEffect(() => {
     if (!active || !endsAt) {
-      setSecondsLeft(0);
       return;
     }
-    setSecondsLeft(compute());
     const id = window.setInterval(() => {
-      setSecondsLeft(compute());
+      setTick((tick) => tick + 1);
     }, 250);
     return () => window.clearInterval(id);
-  }, [active, endsAt, compute]);
+  }, [active, endsAt]);
 
-  return secondsLeft;
+  if (!active || !endsAt) return 0;
+  const remainingMs = new Date(endsAt).getTime() - getSyncedNowMs();
+  return Number.isFinite(remainingMs) ? Math.max(0, Math.ceil(remainingMs / 1000)) : 0;
 }
 
 /**

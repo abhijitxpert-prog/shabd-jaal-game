@@ -14,6 +14,7 @@ import {
   Home,
   Lightbulb,
   LogOut,
+  Trophy,
 } from 'lucide-react';
 import {
   getWordMeaning,
@@ -286,6 +287,13 @@ export function TvPage({ navigate }: TvPageProps) {
 
   // Solve board during reveal to compute "Did You Know / Missed Gems"
   const revealSummary = room?.roundSummary ?? null;
+  const roundWinnerScore = revealSummary?.players.reduce(
+    (highest, player) => Math.max(highest, player.roundScore),
+    0,
+  ) ?? 0;
+  const roundWinners = revealSummary?.players.filter(
+    (player) => roundWinnerScore > 0 && player.roundScore === roundWinnerScore,
+  ) ?? [];
   const foundWordsList = useMemo(() => {
     if (!revealSummary) return [];
     const set = new Set<string>();
@@ -768,6 +776,25 @@ export function TvPage({ navigate }: TvPageProps) {
                   Only unique Hindi finds score!
                 </p>
 
+                <div className="mb-3 flex items-center gap-3 rounded-2xl border border-marigold-400/40 bg-marigold-400/10 px-4 py-3">
+                  <Trophy className="h-6 w-6 shrink-0 text-marigold-400" />
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-marigold-400">
+                      {roundWinners.length > 1 ? 'Round Winners' : 'Round Winner'}
+                    </p>
+                    <p className="truncate font-display text-lg font-extrabold text-white">
+                      {roundWinners.length > 0
+                        ? roundWinners.map((player) => player.nickname).join(' & ')
+                        : 'No points scored this round'}
+                    </p>
+                    {roundWinnerScore > 0 && (
+                      <p className="text-xs font-semibold text-parchment-200/75">
+                        {roundWinnerScore} round points
+                      </p>
+                    )}
+                  </div>
+                </div>
+
                 <div className="jaal-scroll max-h-[38vh] space-y-3 overflow-y-auto pr-1">
                   {revealSummary.players.map((p, rank) => (
                     <div
@@ -846,6 +873,7 @@ export function TvPage({ navigate }: TvPageProps) {
                     board={room.board}
                     gridSize={room.gridSize}
                     highlightPath={selectedGem?.path ?? []}
+                    compact
                   />
                 </div>
               </div>
